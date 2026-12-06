@@ -247,43 +247,22 @@ jobs:
             --platform "Android/${KDECI_ANDROID_ABI}/Qt5/Shared" \
             --only-build --skip-publishing 2>&1 | tee build-krita.log
 
-      - name: Restaurar chave de assinatura do Nanquim
-        id: keycache
-        uses: actions/cache/restore@v4
-        with:
-          path: ~/nanquim-key
-          key: nanquim-signing-key-v1
-
+      # Nanquim: a chave vem SO do secret. Se faltar, a build falha em vez de
+      # gerar uma chave nova - foi assim que a assinatura mudou sem ninguem ver.
       - name: Preparar chave de assinatura
         shell: bash
         env:
           KS_B64: ${{ secrets.NANQUIM_KEYSTORE_B64 }}
           KS_PASS: ${{ secrets.NANQUIM_KEYSTORE_PASS }}
         run: |
-          mkdir -p ~/nanquim-key
-          if [ -n "$KS_B64" ] && [ -n "$KS_PASS" ]; then
-            echo "## Usando a chave permanente dos segredos do repositório"
-            echo "$KS_B64" | base64 -d > ~/nanquim-key/nanquim.jks
-            printf '%s' "$KS_PASS" > ~/nanquim-key/pass
-          elif [ ! -f ~/nanquim-key/nanquim.jks ]; then
-            echo "## Criando uma chave nova (fica no cache privado do repositório)"
-            python3 -c "import secrets;print(secrets.token_urlsafe(24), end='')" > ~/nanquim-key/pass
-            keytool -genkeypair -keystore ~/nanquim-key/nanquim.jks -alias nanquim \
-              -keyalg RSA -keysize 4096 -validity 11000 \
-              -storepass "$(cat ~/nanquim-key/pass)" -keypass "$(cat ~/nanquim-key/pass)" \
-              -dname "CN=Nanquim, O=Nanquim, C=BR" > /dev/null 2>&1
-            echo "NEW_KEY=1" >> "$GITHUB_ENV"
-          else
-            echo "## Usando a chave do cache"
+          if [ -z "$KS_B64" ] || [ -z "$KS_PASS" ]; then
+            echo "::error::NANQUIM_KEYSTORE_B64/PASS ausentes. A build NAO gera chave nova: isso quebraria a atualizacao de quem ja instalou."
+            exit 1
           fi
-          keytool -list -keystore ~/nanquim-key/nanquim.jks -storepass "$(cat ~/nanquim-key/pass)" | grep -i "SHA-256\|SHA256" || true
-
-      - name: Guardar chave nova no cache
-        if: env.NEW_KEY == '1'
-        uses: actions/cache/save@v4
-        with:
-          path: ~/nanquim-key
-          key: nanquim-signing-key-v1
+          mkdir -p ~/nanquim-key
+          echo "$KS_B64" | base64 -d > ~/nanquim-key/nanquim.jks
+          printf '%s' "$KS_PASS" > ~/nanquim-key/pass
+          chmod 600 ~/nanquim-key/nanquim.jks ~/nanquim-key/pass
 
       - name: Gerar o APK
         shell: bash
@@ -305,6 +284,13 @@ jobs:
             --ks-pass "pass:$(cat ~/nanquim-key/pass)" \
             --out "$OUT" "$UNSIGNED"
           rm -f "$UNSIGNED"
+          CERTO="842ecd97a68b4b05667b1afacd586b5cdb4cf8e894962ef071671e24a3092690"
+          CERT=$("$ANDROID_SDK_ROOT/build-tools/36.0.0/apksigner" verify --print-certs "$OUT" | grep -i "SHA-256 digest" | head -1 | awk '{print $NF}' | tr -d ':' | tr 'A-F' 'a-f')
+          if [ "$CERT" != "$CERTO" ]; then
+            echo "::error::Certificado do APK nao bate com o esperado (chave rotacionada?). Esperado $CERTO, obtido $CERT"
+            exit 1
+          fi
+          echo "## certificado confere: $CERT"
           "$ANDROID_SDK_ROOT/build-tools/36.0.0/apksigner" verify "$OUT" && ls -la /mnt/wd/krita/_packaging
 
       - name: Diagnóstico do qmlimportscanner

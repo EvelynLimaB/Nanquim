@@ -1,0 +1,133 @@
+From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
+From: Evelyn Lima <eve@pc-eve.local>
+Date: Sat, 6 Dec 2026 21:40:00 -0300
+Subject: [PATCH] Nanquim: envia blocos de desenho por webhook
+
+O patch 0139 grava cada bloco de edicao em Documents/Desenhos/
+nanquim-sessoes.jsonl. Este acrescenta, depois da escrita, um POST com a mesma
+linha JSON para o endereco lido de Documents/Desenhos/nanquim-webhook.txt (com
+fallback para Documents/). Sem esse arquivo — ou com ele vazio, ou com a linha
+comecando em '#' — nada e enviado e o comportamento e identico ao 0139.
+
+O envio e melhor-esforco: o JSONL continua sendo a fonte da verdade. Se a rede
+falhar, o bloco ja esta no disco e pode ser reenviado pelo coletor. A juncao dos
+blocos em sessoes continua sendo feita pelo Home Assistant, nao pelo app.
+
+Requer Qt5::Network; kritaui ja linka PUBLIC.
+---
+diff --git a/libs/ui/KisDocument.cpp b/libs/ui/KisDocument.cpp
+--- a/libs/ui/KisDocument.cpp
++++ b/libs/ui/KisDocument.cpp
+@@ -59,6 +59,10 @@
+ #include <QFile>
+ #include <QJsonDocument>
+ #include <QJsonObject>
++#include <QNetworkAccessManager>
++#include <QNetworkReply>
++#include <QNetworkRequest>
++#include <QUrl>
+ #include <QStandardPaths>
+ #include <QDir>
+ #include <QDomDocument>
+@@ -2202,6 +2206,54 @@
+ namespace {
+ 
+ /**
++ * Nanquim: endereco que recebe os blocos. Arquivo ausente ou vazio desliga o envio.
++ */
++QString nanquimUrlWebhook()
++{
++    const QStringList pastas = {
++        QStringLiteral("/storage/emulated/0/Documents/Desenhos"),
++        QStringLiteral("/storage/emulated/0/Documents"),
++    };
++
++    for (const QString &pasta : pastas) {
++        QFile arquivo(pasta + QStringLiteral("/nanquim-webhook.txt"));
++        if (!arquivo.open(QIODevice::ReadOnly | QIODevice::Text))
++            continue;
++
++        const QString url = QString::fromUtf8(arquivo.readAll()).trimmed();
++        if (!url.isEmpty() && !url.startsWith(QLatin1Char('#')))
++            return url;
++    }
++
++    return QString();
++}
++
++/**
++ * Nanquim: manda o bloco por POST sem travar a thread de interface.
++ *
++ * O jsonl ja foi escrito antes; se a rede falhar, o bloco continua no disco e
++ * pode ser reenviado pelo coletor. Por isso a resposta e simplesmente descartada.
++ */
++void nanquimEnviarBloco(const QByteArray &corpo)
++{
++    const QString url = nanquimUrlWebhook();
++    if (url.isEmpty())
++        return;
++
++    static QNetworkAccessManager *gerente = nullptr;
++    if (!gerente)
++        gerente = new QNetworkAccessManager(qApp);
++
++    QNetworkRequest pedido{QUrl(url)};
++    pedido.setHeader(QNetworkRequest::ContentTypeHeader,
++                     QStringLiteral("application/json"));
++
++    QNetworkReply *resposta = gerente->post(pedido, corpo);
++    QObject::connect(resposta, &QNetworkReply::finished,
++                     resposta, &QNetworkReply::deleteLater);
++}
++
++/**
+  * Nanquim: registra um bloco de edicao com inicio e fim reais.
+  *
+  * O Krita fecha um bloco quando o usuario fica mais de 30 s sem editar ou a
+@@ -2215,29 +2267,35 @@
+     if (segundos <= 0 || !inicio.isValid() || !fim.isValid())
+         return;
+ 
++    QJsonObject linha;
++    linha.insert(QStringLiteral("doc"), documento);
++    linha.insert(QStringLiteral("start"), inicio.toString(Qt::ISODate));
++    linha.insert(QStringLiteral("end"), fim.toString(Qt::ISODate));
++    linha.insert(QStringLiteral("seconds"), segundos);
++    const QByteArray corpo = QJsonDocument(linha).toJson(QJsonDocument::Compact);
++
+     const QStringList pastas = {
+         QStringLiteral("/storage/emulated/0/Documents/Desenhos"),
+         QStringLiteral("/storage/emulated/0/Documents"),
+     };
+ 
++    bool escrito = false;
+     for (const QString &pasta : pastas) {
+         QDir().mkpath(pasta);
+         QFile arquivo(pasta + QStringLiteral("/nanquim-sessoes.jsonl"));
+         if (!arquivo.open(QIODevice::WriteOnly | QIODevice::Append | QIODevice::Text))
+             continue;
+ 
+-        QJsonObject linha;
+-        linha.insert(QStringLiteral("doc"), documento);
+-        linha.insert(QStringLiteral("start"), inicio.toString(Qt::ISODate));
+-        linha.insert(QStringLiteral("end"), fim.toString(Qt::ISODate));
+-        linha.insert(QStringLiteral("seconds"), segundos);
+-
+-        arquivo.write(QJsonDocument(linha).toJson(QJsonDocument::Compact));
++        arquivo.write(corpo);
+         arquivo.write("\n");
+-        return;
++        escrito = true;
++        break;
+     }
+ 
+-    qWarning() << "Nanquim: nao consegui escrever nanquim-sessoes.jsonl";
++    if (!escrito)
++        qWarning() << "Nanquim: nao consegui escrever nanquim-sessoes.jsonl";
++
++    nanquimEnviarBloco(corpo);
+ #else
+     Q_UNUSED(documento);
+     Q_UNUSED(inicio);
+-- 
+2.43.0

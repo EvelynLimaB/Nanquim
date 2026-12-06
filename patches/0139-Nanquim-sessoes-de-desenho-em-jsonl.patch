@@ -1,0 +1,119 @@
+From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
+From: Evelyn Lima <eve@pc-eve.local>
+Date: Sat, 6 Dec 2026 19:00:00 -0300
+Subject: [PATCH] Nanquim: registrar sessoes de desenho em jsonl
+
+O Krita ja mede o tempo de edicao (updateEditingTime), mas so guarda o total
+acumulado dentro do .kra, e apenas no salvamento. Nao existe registro de quando
+cada bloco comecou e terminou.
+
+Este patch anexa uma linha JSON por bloco fechado, com inicio, fim e segundos,
+em Documents/Desenhos/nanquim-sessoes.jsonl (com fallback para Documents/).
+Quem junta os blocos em sessoes e o coletor do host; o app apenas registra o
+fato, sem interpretar.
+
+Requer MANAGE_EXTERNAL_STORAGE (instalacao por sideload).
+---
+diff --git a/libs/ui/KisDocument.cpp b/libs/ui/KisDocument.cpp
+index a8f4ed6..1bf85a5 100644
+--- a/libs/ui/KisDocument.cpp
++++ b/libs/ui/KisDocument.cpp
+@@ -55,6 +55,10 @@
+ #include <QTextBrowser>
+ #include <QApplication>
+ #include <QBuffer>
++#include <QDateTime>
++#include <QFile>
++#include <QJsonDocument>
++#include <QJsonObject>
+ #include <QStandardPaths>
+ #include <QDir>
+ #include <QDomDocument>
+@@ -2195,17 +2199,71 @@ bool KisDocument::isRecovered() const
+     return d->isRecovered;
+ }
+ 
++namespace {
++
++/**
++ * Nanquim: registra um bloco de edicao com inicio e fim reais.
++ *
++ * O Krita fecha um bloco quando o usuario fica mais de 30 s sem editar ou a
++ * cada 60 s de edicao continua. Cada bloco vira uma linha no arquivo; o
++ * coletor do host junta blocos proximos em sessoes.
++ */
++void nanquimRegistrarSessao(const QString &documento, const QDateTime &inicio,
++                            const QDateTime &fim, int segundos)
++{
++#ifdef Q_OS_ANDROID
++    if (segundos <= 0 || !inicio.isValid() || !fim.isValid())
++        return;
++
++    const QStringList pastas = {
++        QStringLiteral("/storage/emulated/0/Documents/Desenhos"),
++        QStringLiteral("/storage/emulated/0/Documents"),
++    };
++
++    for (const QString &pasta : pastas) {
++        QDir().mkpath(pasta);
++        QFile arquivo(pasta + QStringLiteral("/nanquim-sessoes.jsonl"));
++        if (!arquivo.open(QIODevice::WriteOnly | QIODevice::Append | QIODevice::Text))
++            continue;
++
++        QJsonObject linha;
++        linha.insert(QStringLiteral("doc"), documento);
++        linha.insert(QStringLiteral("start"), inicio.toString(Qt::ISODate));
++        linha.insert(QStringLiteral("end"), fim.toString(Qt::ISODate));
++        linha.insert(QStringLiteral("seconds"), segundos);
++
++        arquivo.write(QJsonDocument(linha).toJson(QJsonDocument::Compact));
++        arquivo.write("\n");
++        return;
++    }
++
++    qWarning() << "Nanquim: nao consegui escrever nanquim-sessoes.jsonl";
++#else
++    Q_UNUSED(documento);
++    Q_UNUSED(inicio);
++    Q_UNUSED(fim);
++    Q_UNUSED(segundos);
++#endif
++}
++
++} // namespace
++
+ void KisDocument::updateEditingTime(bool forceStoreElapsed)
+ {
++    const QString nanquimDoc = localFilePath().isEmpty()
++        ? d->docInfo->aboutInfo(QStringLiteral("title")) : localFilePath();
+     QDateTime now = QDateTime::currentDateTime();
+     int firstModDelta = d->firstMod.secsTo(now);
+     int lastModDelta = d->lastMod.secsTo(now);
+ 
+     if (lastModDelta > 30) {
+-        d->docInfo->setAboutInfo("editing-time", QString::number(d->docInfo->aboutInfo("editing-time").toInt() + d->firstMod.secsTo(d->lastMod)));
++        const int segundos = d->firstMod.secsTo(d->lastMod);
++        d->docInfo->setAboutInfo("editing-time", QString::number(d->docInfo->aboutInfo("editing-time").toInt() + segundos));
++        nanquimRegistrarSessao(nanquimDoc, d->firstMod, d->lastMod, segundos);
+         d->firstMod = now;
+     } else if (firstModDelta > 60 || forceStoreElapsed) {
+         d->docInfo->setAboutInfo("editing-time", QString::number(d->docInfo->aboutInfo("editing-time").toInt() + firstModDelta));
++        nanquimRegistrarSessao(nanquimDoc, d->firstMod, now, firstModDelta);
+         d->firstMod = now;
+     }
+ 
+diff --git a/packaging/android/apk/AndroidManifest.xml b/packaging/android/apk/AndroidManifest.xml
+index 553aff4..8d1fcc9 100644
+--- a/packaging/android/apk/AndroidManifest.xml
++++ b/packaging/android/apk/AndroidManifest.xml
+@@ -3,6 +3,8 @@
+ 
+     <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+ 
++    <uses-permission android:name="android.permission.MANAGE_EXTERNAL_STORAGE" />
++
+     <application android:hardwareAccelerated="true"
+                  android:name="org.qtproject.qt5.android.bindings.QtApplication"
+                  android:label="Krita"
+-- 
+2.43.0

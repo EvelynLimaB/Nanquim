@@ -1,0 +1,63 @@
+From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
+From: Evelyn Lima <eve@pc-eve.local>
+Date: Tue, 8 Dec 2026 18:30:00 -0300
+Subject: [PATCH] Nanquim: bloco a cada 30 s e chave de documento estavel
+
+Dois problemas medidos com desenho real:
+
+1. A chave do documento vinha da URI ou, quando ela ainda nao existia, do
+   titulo cru. Um documento novo gravava "Manga B4" e, depois do primeiro
+   salvamento, passava a gravar a URI - o mesmo desenho virava duas sessoes
+   na juncao feita pelo host.
+
+2. O bloco so fechava a cada 60 s ou numa pausa de 30 s. O Android mata o
+   processo por memoria (signal 9), e o intervalo inteiro se perdia.
+
+Agora o titulo vai prefixado com "titulo:" (nunca colide com um caminho) e o
+bloco fecha a cada 30 s de edicao continua. No fechamento forcado, o fim do
+bloco e o ultimo instante realmente editado, para que a ociosidade nao entre
+como tempo de desenho.
+
+---diff --git a/libs/ui/KisDocument.cpp b/libs/ui/KisDocument.cpp
+index d7dd6de..8b6c5dc 100644
+--- a/libs/ui/KisDocument.cpp
++++ b/libs/ui/KisDocument.cpp
+@@ -2308,8 +2308,12 @@ void nanquimRegistrarSessao(const QString &documento, const QDateTime &inicio,
+ 
+ void KisDocument::updateEditingTime(bool forceStoreElapsed)
+ {
+-    const QString nanquimDoc = localFilePath().isEmpty()
+-        ? d->docInfo->aboutInfo(QStringLiteral("title")) : localFilePath();
++    // A URI identifica o documento entre blocos e sessoes; enquanto ela nao
++    // existe (documento novo, nunca salvo), o titulo entra marcado para nao
++    // colidir com um caminho de verdade.
++    QString nanquimDoc = localFilePath();
++    if (nanquimDoc.isEmpty())
++        nanquimDoc = QStringLiteral("titulo:") + d->docInfo->aboutInfo(QStringLiteral("title"));
+     QDateTime now = QDateTime::currentDateTime();
+     int firstModDelta = d->firstMod.secsTo(now);
+     int lastModDelta = d->lastMod.secsTo(now);
+@@ -2319,9 +2323,17 @@ void KisDocument::updateEditingTime(bool forceStoreElapsed)
+         d->docInfo->setAboutInfo("editing-time", QString::number(d->docInfo->aboutInfo("editing-time").toInt() + segundos));
+         nanquimRegistrarSessao(nanquimDoc, d->firstMod, d->lastMod, segundos);
+         d->firstMod = now;
+-    } else if (firstModDelta > 60 || forceStoreElapsed) {
+-        d->docInfo->setAboutInfo("editing-time", QString::number(d->docInfo->aboutInfo("editing-time").toInt() + firstModDelta));
+-        nanquimRegistrarSessao(nanquimDoc, d->firstMod, now, firstModDelta);
++    } else if (firstModDelta > 30 || forceStoreElapsed) {
++        // Bloco a cada 30 s de edicao continua: se o Android matar o processo
++        // (signal 9), perde-se no maximo meio minuto. No fechamento forcado, o
++        // fim e o ultimo instante realmente editado: usar "now" contaria a
++        // ociosidade como tempo de desenho.
++        const QDateTime fimBloco = forceStoreElapsed ? d->lastMod : now;
++        const int segundos = d->firstMod.secsTo(fimBloco);
++        if (segundos > 0) {
++            d->docInfo->setAboutInfo("editing-time", QString::number(d->docInfo->aboutInfo("editing-time").toInt() + segundos));
++            nanquimRegistrarSessao(nanquimDoc, d->firstMod, fimBloco, segundos);
++        }
+         d->firstMod = now;
+     }
+ 
+
+-- 
+2.43.0

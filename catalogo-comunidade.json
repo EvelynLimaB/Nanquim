@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "source": "https://krita-artists.org/c/resources/brushes-and-bundles/32",
   "stats": {
     "total": 153,
@@ -203,7 +203,7 @@
       "author": "n\"",
       "category": "Pintura",
       "format": ".zip",
-      "license": "Krita-Artists · 43 curtidas",
+      "license": "Krita-Artists · 44 curtidas",
       "description": "dawnload to use: extract it to ‘templates’ in resource folder or open the .kra file then using: File ‣ Create_Template_from_Image. feel free to share what u create..",
       "tags": [
         "zip"
@@ -260,7 +260,7 @@
       "author": "Emil",
       "category": "Pintura",
       "format": "Tópico",
-      "license": "Krita-Artists · 947 curtidas",
+      "license": "Krita-Artists · 948 curtidas",
       "description": "Thick paint/impasto style RGBA brushes. Here are some brushes that tries to imitate some thick paint features. The light direction is baked into the animated brush tips to make it appear…",
       "tags": [
         "{'id': 70, 'name': 'brushes', 'slug': 'brushes'}",
@@ -306,7 +306,7 @@
       "author": "Draneria",
       "category": "Pintura",
       "format": "Tópico",
-      "license": "Krita-Artists · 678 curtidas",
+      "license": "Krita-Artists · 680 curtidas",
       "description": "A bundle designed to emulate metallic effects, for Krita. This is my first time making brushes! If anyone tries them out, I’d absolutely love to see your art. These can definitely be…",
       "tags": [
         "{'id': 70, 'name': 'brushes', 'slug': 'brushes'}",
@@ -350,7 +350,7 @@
       "author": "Wincenty Aster Kocima",
       "category": "Nanquim",
       "format": "Tópico",
-      "license": "Krita-Artists · 453 curtidas",
+      "license": "Krita-Artists · 454 curtidas",
       "description": "Another highlight that I haven’t seen be talked about; Null! On their itch.io , they have a big set of collections with textures and brushes. Link —> Some previews pulled from their itch…",
       "tags": [
         "{'id': 70, 'name': 'brushes', 'slug': 'brushes'}",
@@ -701,7 +701,7 @@
       "author": "Wincenty Aster Kocima",
       "category": "Pintura",
       "format": "Tópico",
-      "license": "Krita-Artists · 210 curtidas",
+      "license": "Krita-Artists · 211 curtidas",
       "description": "Main post overhaul; click the orange pen near the date to see older versions of this post! A little demo of a few, select brushes! Welcome to a tiny big resource bundle I’ve been working…",
       "tags": [
         "{'id': 70, 'name': 'brushes', 'slug': 'brushes'}",
@@ -720,7 +720,7 @@
       "author": "Venu",
       "category": "Pintura",
       "format": "Tópico",
-      "license": "Krita-Artists · 205 curtidas",
+      "license": "Krita-Artists · 206 curtidas",
       "description": "This one was a bit more experimental. I was messing around with the smudge engine. Feel free to use these brushes for all your jumbled up pixel needs. Let me know if there are any issues…",
       "tags": [
         "{'id': 70, 'name': 'brushes', 'slug': 'brushes'}",
@@ -778,7 +778,7 @@
       "author": "Alba Fox",
       "category": "Nanquim",
       "format": "Tópico",
-      "license": "Krita-Artists · 183 curtidas",
+      "license": "Krita-Artists · 185 curtidas",
       "description": "Alba Lineart I created a brush pack for Krita because I wasn’t happy with my current brushes. This pack is based on a larger, older pack I had planned to release, but all my Krita data was…",
       "tags": [
         "{'id': 70, 'name': 'brushes', 'slug': 'brushes'}",
@@ -1802,7 +1802,7 @@
       "author": "Manu",
       "category": "Pintura",
       "format": "Tópico",
-      "license": "Krita-Artists · 82 curtidas",
+      "license": "Krita-Artists · 83 curtidas",
       "description": "This bundle is made up of various miscellaneous brushes, some of which I made for people who requested recreations of brushes from other programs, or for myself trying to replicate random…",
       "tags": [
         "{'id': 70, 'name': 'brushes', 'slug': 'brushes'}",
@@ -1948,6 +1948,22 @@
       "preview_url": "https://krita-artists.org/uploads/default/original/3X/9/c/9ce8a70b62cd074d0d5c97b4c4349aaff266540f.jpeg"
     },
     {
+      "id": "ka-194829",
+      "name": "Rake Brushes!",
+      "author": "PeacockGolden",
+      "category": "Pintura",
+      "format": "Tópico",
+      "license": "Krita-Artists · 45 curtidas",
+      "description": "After quite a while, I’m back with some new brushes for you! I was inspired by those CSP/Procreate brushes where the lines gave the drawing more texture, so I did my best to replicate…",
+      "tags": [
+        "{'id': 70, 'name': 'brushes', 'slug': 'brushes'}",
+        "{'id': 75, 'name': 'bundles', 'slug': 'bundles'}"
+      ],
+      "download_url": "",
+      "page_url": "https://krita-artists.org/t/rake-brushes/194829",
+      "preview_url": "https://krita-artists.org/uploads/default/optimized/3X/1/c/1c3628eb1dfe02c4aada6fb83bd96170e24a0a5b_2_1024x718.jpeg"
+    },
+    {
       "id": "ka-191461",
       "name": "78's various brushes",
       "author": "78 - 7aiga",
@@ -1964,20 +1980,17 @@
       "preview_url": "https://krita-artists.org/uploads/default/optimized/3X/a/5/a54086113887a033efbf2f3e90b9cf31eff25dfc_2_1024x525.jpeg"
     },
     {
-      "id": "ka-194829",
-      "name": "Rake Brushes!",
-      "author": "PeacockGolden",
+      "id": "ka-188324",
+      "name": "\"Group of people\" brush",
+      "author": "asy133",
       "category": "Pintura",
       "format": "Tópico",
       "license": "Krita-Artists · 43 curtidas",
-      "description": "After quite a while, I’m back with some new brushes for you! I was inspired by those CSP/Procreate brushes where the lines gave the drawing more texture, so I did my best to replicate…",
-      "tags": [
-        "{'id': 70, 'name': 'brushes', 'slug': 'brushes'}",
-        "{'id': 75, 'name': 'bundles', 'slug': 'bundles'}"
-      ],
+      "description": "Finally I was able to make brushes The brush is a group of random people, the first with details and the other without I hope someone benefits from it, especially since it took me some…",
+      "tags": [],
       "download_url": "",
-      "page_url": "https://krita-artists.org/t/rake-brushes/194829",
-      "preview_url": "https://krita-artists.org/uploads/default/optimized/3X/1/c/1c3628eb1dfe02c4aada6fb83bd96170e24a0a5b_2_1024x718.jpeg"
+      "page_url": "https://krita-artists.org/t/group-of-people-brush/188324",
+      "preview_url": "https://krita-artists.org/uploads/default/original/3X/c/f/cfff1f98ecbecbde0f993b59a6d8c904566de8be.jpeg"
     },
     {
       "id": "ka-145413",
@@ -2012,19 +2025,6 @@
       "preview_url": "https://krita-artists.org/uploads/default/optimized/3X/d/6/d6067e9a4d0159ecabcb54f855ed8b6639217ec2_2_1024x723.jpeg"
     },
     {
-      "id": "ka-188324",
-      "name": "\"Group of people\" brush",
-      "author": "asy133",
-      "category": "Pintura",
-      "format": "Tópico",
-      "license": "Krita-Artists · 39 curtidas",
-      "description": "Finally I was able to make brushes The brush is a group of random people, the first with details and the other without I hope someone benefits from it, especially since it took me some…",
-      "tags": [],
-      "download_url": "",
-      "page_url": "https://krita-artists.org/t/group-of-people-brush/188324",
-      "preview_url": "https://krita-artists.org/uploads/default/original/3X/c/f/cfff1f98ecbecbde0f993b59a6d8c904566de8be.jpeg"
-    },
-    {
       "id": "ka-193410",
       "name": "Custom brushes - mostly textured and kind of wispy",
       "author": "bobo",
@@ -2045,7 +2045,7 @@
       "author": "levirznd",
       "category": "Retícula",
       "format": "Tópico",
-      "license": "Krita-Artists · 30 curtidas",
+      "license": "Krita-Artists · 32 curtidas",
       "description": "Hello. This is my first time posting here, so nice to meet you all! (I’ve read the forum guidelines, but please let me know if I am posting this correctly) So, I made these two bundles for…",
       "tags": [
         "{'id': 70, 'name': 'brushes', 'slug': 'brushes'}",

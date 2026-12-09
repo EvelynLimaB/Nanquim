@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "source": "https://krita-artists.org/c/resources/brushes-and-bundles/32",
   "stats": {
     "total": 153,
@@ -29,7 +29,7 @@
       "author": "Ramon Miranda",
       "category": "Lápis",
       "format": ".zip",
-      "license": "Krita-Artists · 1218 curtidas",
+      "license": "Krita-Artists · 1219 curtidas",
       "description": "Because you need to feel the plaseure to draw. They are soft and very easy to use. UPDATE 8/2026 NEW 40 BRUSH BUNDLE AND V3 INTRO VIDEO: DOWNLOAD: DOWNLOAD Brushes, PDF with user guide…",
       "tags": [
         "{'id': 70, 'name': 'brushes', 'slug': 'brushes'}",
@@ -247,7 +247,7 @@
       "author": "Pesi",
       "category": "Nanquim",
       "format": "Tópico",
-      "license": "Krita-Artists · 1055 curtidas",
+      "license": "Krita-Artists · 1057 curtidas",
       "description": "Here is Gumroad link to download free set of watercolor brushes. Soon I will show some examples how they work.",
       "tags": [],
       "download_url": "",
@@ -260,7 +260,7 @@
       "author": "Emil",
       "category": "Pintura",
       "format": "Tópico",
-      "license": "Krita-Artists · 948 curtidas",
+      "license": "Krita-Artists · 949 curtidas",
       "description": "Thick paint/impasto style RGBA brushes. Here are some brushes that tries to imitate some thick paint features. The light direction is baked into the animated brush tips to make it appear…",
       "tags": [
         "{'id': 70, 'name': 'brushes', 'slug': 'brushes'}",
@@ -306,7 +306,7 @@
       "author": "Draneria",
       "category": "Pintura",
       "format": "Tópico",
-      "license": "Krita-Artists · 680 curtidas",
+      "license": "Krita-Artists · 681 curtidas",
       "description": "A bundle designed to emulate metallic effects, for Krita. This is my first time making brushes! If anyone tries them out, I’d absolutely love to see your art. These can definitely be…",
       "tags": [
         "{'id': 70, 'name': 'brushes', 'slug': 'brushes'}",
@@ -324,7 +324,7 @@
       "author": "Chess",
       "category": "Nanquim",
       "format": "Tópico",
-      "license": "Krita-Artists · 651 curtidas",
+      "license": "Krita-Artists · 652 curtidas",
       "description": "I made a G pen brush, inspired by one of the brushes I usually use in Clip Studio:",
       "tags": [],
       "download_url": "",
@@ -350,7 +350,7 @@
       "author": "Wincenty Aster Kocima",
       "category": "Nanquim",
       "format": "Tópico",
-      "license": "Krita-Artists · 454 curtidas",
+      "license": "Krita-Artists · 455 curtidas",
       "description": "Another highlight that I haven’t seen be talked about; Null! On their itch.io , they have a big set of collections with textures and brushes. Link —> Some previews pulled from their itch…",
       "tags": [
         "{'id': 70, 'name': 'brushes', 'slug': 'brushes'}",
@@ -760,6 +760,22 @@
       "preview_url": "https://krita-artists.org/uploads/default/optimized/3X/e/c/ecceafb4eec5ab7219d18f4e71c435441b563475_2_1024x597.jpeg"
     },
     {
+      "id": "ka-187153",
+      "name": "Alba Fox Manga Brush Pack",
+      "author": "Alba Fox",
+      "category": "Nanquim",
+      "format": "Tópico",
+      "license": "Krita-Artists · 187 curtidas",
+      "description": "Alba Lineart I created a brush pack for Krita because I wasn’t happy with my current brushes. This pack is based on a larger, older pack I had planned to release, but all my Krita data was…",
+      "tags": [
+        "{'id': 70, 'name': 'brushes', 'slug': 'brushes'}",
+        "{'id': 75, 'name': 'bundles', 'slug': 'bundles'}"
+      ],
+      "download_url": "",
+      "page_url": "https://krita-artists.org/t/alba-fox-manga-brush-pack/187153",
+      "preview_url": "https://krita-artists.org/uploads/default/optimized/3X/d/d/dd3723f9d06aaefb05cb0411ae44b73f1934965b_2_819x1024.jpeg"
+    },
+    {
       "id": "ka-92057",
       "name": "Glitter gel pens .°˖✧",
       "author": "Nyxie",
@@ -771,22 +787,6 @@
       "download_url": "",
       "page_url": "https://krita-artists.org/t/glitter-gel-pens/92057",
       "preview_url": "https://krita-artists.org/uploads/default/optimized/3X/e/0/e0c3ece5f925aad4bfe0da83162fa68981b95178_2_913x1024.jpeg"
-    },
-    {
-      "id": "ka-187153",
-      "name": "Alba Fox Manga Brush Pack",
-      "author": "Alba Fox",
-      "category": "Nanquim",
-      "format": "Tópico",
-      "license": "Krita-Artists · 185 curtidas",
-      "description": "Alba Lineart I created a brush pack for Krita because I wasn’t happy with my current brushes. This pack is based on a larger, older pack I had planned to release, but all my Krita data was…",
-      "tags": [
-        "{'id': 70, 'name': 'brushes', 'slug': 'brushes'}",
-        "{'id': 75, 'name': 'bundles', 'slug': 'bundles'}"
-      ],
-      "download_url": "",
-      "page_url": "https://krita-artists.org/t/alba-fox-manga-brush-pack/187153",
-      "preview_url": "https://krita-artists.org/uploads/default/optimized/3X/d/d/dd3723f9d06aaefb05cb0411ae44b73f1934965b_2_819x1024.jpeg"
     },
     {
       "id": "ka-56626",
@@ -836,7 +836,7 @@
       "author": "Inkk",
       "category": "Nanquim",
       "format": "Tópico",
-      "license": "Krita-Artists · 173 curtidas",
+      "license": "Krita-Artists · 174 curtidas",
       "description": "Hello all! I finished development on the latest brush bundle. This time around it’s for gemstones / light effects and light accents. Link at the bottom of the post. I hope you find it…",
       "tags": [
         "{'id': 70, 'name': 'brushes', 'slug': 'brushes'}",
@@ -1366,6 +1366,22 @@
       "preview_url": "https://krita-artists.org/uploads/default/optimized/3X/5/e/5e8302ba2632b63ec062e602432c63249c02034d_2_1024x576.jpeg"
     },
     {
+      "id": "ka-184267",
+      "name": "I tried to create a brush similar of shirahama brush",
+      "author": "dounanut",
+      "category": "Pintura",
+      "format": "Tópico",
+      "license": "Krita-Artists · 105 curtidas",
+      "description": "is my first time making brushes",
+      "tags": [
+        "{'id': 70, 'name': 'brushes', 'slug': 'brushes'}",
+        "{'id': 75, 'name': 'bundles', 'slug': 'bundles'}"
+      ],
+      "download_url": "",
+      "page_url": "https://krita-artists.org/t/i-tried-to-create-a-brush-similar-of-shirahama-brush/184267",
+      "preview_url": "https://krita-artists.org/uploads/default/optimized/3X/8/1/81b3c317f07f41252ba348998fefec7ec9c318f6_2_1024x1018.jpeg"
+    },
+    {
       "id": "ka-128563",
       "name": "Gradient tool & maps: resources",
       "author": "Victoria",
@@ -1392,22 +1408,6 @@
       "download_url": "",
       "page_url": "https://krita-artists.org/t/inkksunas-spontaneous-brush-bundle-free/69646",
       "preview_url": "https://krita-artists.org/uploads/default/original/3X/1/6/16b733870b4d39c16d347de074043ae8d9efb9f4.png"
-    },
-    {
-      "id": "ka-184267",
-      "name": "I tried to create a brush similar of shirahama brush",
-      "author": "dounanut",
-      "category": "Pintura",
-      "format": "Tópico",
-      "license": "Krita-Artists · 104 curtidas",
-      "description": "is my first time making brushes",
-      "tags": [
-        "{'id': 70, 'name': 'brushes', 'slug': 'brushes'}",
-        "{'id': 75, 'name': 'bundles', 'slug': 'bundles'}"
-      ],
-      "download_url": "",
-      "page_url": "https://krita-artists.org/t/i-tried-to-create-a-brush-similar-of-shirahama-brush/184267",
-      "preview_url": "https://krita-artists.org/uploads/default/optimized/3X/8/1/81b3c317f07f41252ba348998fefec7ec9c318f6_2_1024x1018.jpeg"
     },
     {
       "id": "ka-72013",
@@ -1819,7 +1819,7 @@
       "author": "Ergo",
       "category": "Lápis",
       "format": "Tópico",
-      "license": "Krita-Artists · 68 curtidas",
+      "license": "Krita-Artists · 69 curtidas",
       "description": "Hello! First post here and wanted to share a pencil brush I made. I used the charcoal pencil by David Revoy as a base. His work is great but it didn’t exactly suit my needs so I modified…",
       "tags": [],
       "download_url": "",
@@ -1864,7 +1864,7 @@
       "author": "D-K-S",
       "category": "Nanquim",
       "format": "Tópico",
-      "license": "Krita-Artists · 63 curtidas",
+      "license": "Krita-Artists · 66 curtidas",
       "description": "Hello everyone, I have created a brush set that simulates Chinese ink wash painting. Here is a preview of some of the brush effects: Inking Brushes and Coloring Brushes Flatting Brushes…",
       "tags": [],
       "download_url": "",
@@ -1890,7 +1890,7 @@
       "author": "Meipol",
       "category": "Pintura",
       "format": "Tópico",
-      "license": "Krita-Artists · 59 curtidas",
+      "license": "Krita-Artists · 61 curtidas",
       "description": "Hello, first time posting here~ I came across this brush online and really liked it. Unfortunately, it was made for Procreate, so I decided to try recreating it for Krita. The original…",
       "tags": [
         "{'id': 70, 'name': 'brushes', 'slug': 'brushes'}"
@@ -1953,7 +1953,7 @@
       "author": "PeacockGolden",
       "category": "Pintura",
       "format": "Tópico",
-      "license": "Krita-Artists · 45 curtidas",
+      "license": "Krita-Artists · 47 curtidas",
       "description": "After quite a while, I’m back with some new brushes for you! I was inspired by those CSP/Procreate brushes where the lines gave the drawing more texture, so I did my best to replicate…",
       "tags": [
         "{'id': 70, 'name': 'brushes', 'slug': 'brushes'}",
@@ -1969,7 +1969,7 @@
       "author": "78 - 7aiga",
       "category": "Nanquim",
       "format": "Tópico",
-      "license": "Krita-Artists · 44 curtidas",
+      "license": "Krita-Artists · 45 curtidas",
       "description": "hi all! decided to post some of the brushes i made for myself since i think some other people might enjoy messing around with them download here, google drive 10 brushes total. though the…",
       "tags": [
         "{'id': 70, 'name': 'brushes', 'slug': 'brushes'}",
@@ -2030,7 +2030,7 @@
       "author": "bobo",
       "category": "Nanquim",
       "format": "Tópico",
-      "license": "Krita-Artists · 33 curtidas",
+      "license": "Krita-Artists · 34 curtidas",
       "description": "Some custom brushes I made (ft. drawing of my cat made with this pack!) I made these a while ago, they’re mostly custom textures but I think one or two of them are edits of other brushes…",
       "tags": [
         "{'id': 75, 'name': 'bundles', 'slug': 'bundles'}"
@@ -2092,7 +2092,7 @@
       "author": "Narklos",
       "category": "Pintura",
       "format": "Tópico",
-      "license": "Krita-Artists · 25 curtidas",
+      "license": "Krita-Artists · 26 curtidas",
       "description": "Hey everyone! I’ve been using this site for a while and felt it was finally time to give a little something back. I’ve made a set of six blending brushes! They each behave a little…",
       "tags": [
         "{'id': 70, 'name': 'brushes', 'slug': 'brushes'}",
@@ -2124,7 +2124,7 @@
       "author": "Martin AIELLO",
       "category": "Pintura",
       "format": "Tópico",
-      "license": "Krita-Artists · 20 curtidas",
+      "license": "Krita-Artists · 21 curtidas",
       "description": "Gouache ! - Brush Set for Krita [FREE] Gouache ! - Brush Set for Krita This pack includes 3 brushes: a classic round KAERELL-type with very high coverage, a versatile sable-type flat, and…",
       "tags": [
         "{'id': 70, 'name': 'brushes', 'slug': 'brushes'}",
@@ -2133,6 +2133,22 @@
       "download_url": "",
       "page_url": "https://krita-artists.org/t/gouache-brush-set-for-krita/193700",
       "preview_url": "https://krita-artists.org/uploads/default/optimized/3X/3/1/3149da4fffe9c1cae76293f83c6d02ead7d31a64_2_1024x1024.jpeg"
+    },
+    {
+      "id": "ka-194006",
+      "name": "OUTLINE Brush (by KritaLike)",
+      "author": "ARYLUNEIX",
+      "category": "Pintura",
+      "format": "Tópico",
+      "license": "Krita-Artists · 21 curtidas",
+      "description": "This brush set was created to support the idea of ​​adding a new “Alpha replacement” blending mode ; if you like this set, please vote for the idea so that, in the future, everyone can…",
+      "tags": [
+        "{'id': 70, 'name': 'brushes', 'slug': 'brushes'}",
+        "{'id': 75, 'name': 'bundles', 'slug': 'bundles'}"
+      ],
+      "download_url": "",
+      "page_url": "https://krita-artists.org/t/outline-brush-by-kritalike/194006",
+      "preview_url": "https://krita-artists.org/uploads/default/optimized/3X/8/2/82944982bfb9fa68e904cf5d76c6cb59c01520cd_2_1024x1024.jpeg"
     },
     {
       "id": "ka-194622",
@@ -2149,22 +2165,6 @@
       "download_url": "",
       "page_url": "https://krita-artists.org/t/al-2-pencils/194622",
       "preview_url": "https://krita-artists.org/uploads/default/original/3X/f/4/f44b110478fedc35f6b8bbd9f24d50e17af5ab15.jpeg"
-    },
-    {
-      "id": "ka-194006",
-      "name": "OUTLINE Brush (by KritaLike)",
-      "author": "ARYLUNEIX",
-      "category": "Pintura",
-      "format": "Tópico",
-      "license": "Krita-Artists · 20 curtidas",
-      "description": "This brush set was created to support the idea of ​​adding a new “Alpha replacement” blending mode ; if you like this set, please vote for the idea so that, in the future, everyone can…",
-      "tags": [
-        "{'id': 70, 'name': 'brushes', 'slug': 'brushes'}",
-        "{'id': 75, 'name': 'bundles', 'slug': 'bundles'}"
-      ],
-      "download_url": "",
-      "page_url": "https://krita-artists.org/t/outline-brush-by-kritalike/194006",
-      "preview_url": "https://krita-artists.org/uploads/default/optimized/3X/8/2/82944982bfb9fa68e904cf5d76c6cb59c01520cd_2_1024x1024.jpeg"
     },
     {
       "id": "ka-192497",

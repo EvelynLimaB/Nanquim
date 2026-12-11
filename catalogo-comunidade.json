@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "source": "https://krita-artists.org/c/resources/brushes-and-bundles/32",
   "stats": {
     "total": 153,
-    "instalacao_direta": 13,
+    "instalacao_direta": 14,
     "manuais": 0
   },
   "items": [
@@ -134,6 +134,21 @@
       "download_url": "https://www.dropbox.com/scl/fi/7q9v4svm7ce775jxg6hlv/Outline-brushes.zip?rlkey=g9ksqf7pk8av7qxwkyo2qtc7b&st=avhcougc&dl=1",
       "page_url": "https://krita-artists.org/t/outline-brushes/95656",
       "preview_url": "https://krita-artists.org/uploads/default/original/3X/4/b/4b45962d4354cc907729a96832ebd6c7e592e0c7.jpeg"
+    },
+    {
+      "id": "ka-19360",
+      "name": "Impressionism with Krita in 2021. Are you in?",
+      "author": "Ramon Miranda",
+      "category": "Nanquim",
+      "format": ".bundle",
+      "license": "Krita-Artists · 140 curtidas",
+      "description": "Here we go with another video. But first, the premiere, will you be there? YOUTUBE and enjoy Video Premiere link: Is going to be lot of fun, i will keep this thread for posting community…",
+      "tags": [
+        "bundle"
+      ],
+      "download_url": "https://files.kde.org/krita/extras/Impression_V1.1_2023.bundle",
+      "page_url": "https://krita-artists.org/t/impressionism-with-krita-in-2021-are-you-in/19360",
+      "preview_url": "https://krita-artists.org/uploads/default/optimized/3X/6/8/68a0f26bbe8575566ced9cfd03cd5095a713918d_2_1024x723.jpeg"
     },
     {
       "id": "ka-146042",
@@ -418,6 +433,21 @@
       "preview_url": "https://krita-artists.org/uploads/default/optimized/3X/3/c/3cdaa04c7fb4bbcc759194eba470e65b5efbb519_2_819x1024.jpeg"
     },
     {
+      "id": "ka-49716",
+      "name": "Replicating CSP's Nacho-Pen For Krita",
+      "author": "Rui",
+      "category": "Pintura",
+      "format": "Tópico",
+      "license": "Krita-Artists · 338 curtidas",
+      "description": "Is there a way to replicate this brush in krita?I know i cant import directly but i feel a bit lost toggling the settings for brushes in krita",
+      "tags": [
+        "{'id': 70, 'name': 'brushes', 'slug': 'brushes'}"
+      ],
+      "download_url": "",
+      "page_url": "https://krita-artists.org/t/replicating-csps-nacho-pen-for-krita/49716",
+      "preview_url": "https://krita-artists.org/uploads/default/original/3X/9/2/92e56c75bd0da9bef728402afa320c836e963e46.png"
+    },
+    {
       "id": "ka-79814",
       "name": "Lur Noise's (that's me) brush pack",
       "author": "lurnoise",
@@ -432,21 +462,6 @@
       "download_url": "",
       "page_url": "https://krita-artists.org/t/lur-noises-thats-me-brush-pack/79814",
       "preview_url": "https://krita-artists.org/uploads/default/optimized/3X/5/f/5f00e9cfb00b0f5872b881094fe287b836da3fd6_2_1024x1024.jpeg"
-    },
-    {
-      "id": "ka-49716",
-      "name": "Replicating CSP's Nacho-Pen For Krita",
-      "author": "Rui",
-      "category": "Pintura",
-      "format": "Tópico",
-      "license": "Krita-Artists · 337 curtidas",
-      "description": "Is there a way to replicate this brush in krita?I know i cant import directly but i feel a bit lost toggling the settings for brushes in krita",
-      "tags": [
-        "{'id': 70, 'name': 'brushes', 'slug': 'brushes'}"
-      ],
-      "download_url": "",
-      "page_url": "https://krita-artists.org/t/replicating-csps-nacho-pen-for-krita/49716",
-      "preview_url": "https://krita-artists.org/uploads/default/original/3X/9/2/92e56c75bd0da9bef728402afa320c836e963e46.png"
     },
     {
       "id": "ka-60632",
@@ -1006,19 +1021,6 @@
       "preview_url": "https://krita-artists.org/uploads/default/optimized/3X/0/3/03f8dca7373954a4c0f83e3a7958cff0d38c58f3_2_1024x1024.jpeg"
     },
     {
-      "id": "ka-19360",
-      "name": "Impressionism with Krita in 2021. Are you in?",
-      "author": "Ramon Miranda",
-      "category": "Nanquim",
-      "format": "Tópico",
-      "license": "Krita-Artists · 140 curtidas",
-      "description": "Here we go with another video. But first, the premiere, will you be there? YOUTUBE and enjoy Video Premiere link: Is going to be lot of fun, i will keep this thread for posting community…",
-      "tags": [],
-      "download_url": "",
-      "page_url": "https://krita-artists.org/t/impressionism-with-krita-in-2021-are-you-in/19360",
-      "preview_url": "https://krita-artists.org/uploads/default/optimized/3X/6/8/68a0f26bbe8575566ced9cfd03cd5095a713918d_2_1024x723.jpeg"
-    },
-    {
       "id": "ka-115126",
       "name": "Aurelia’s Lineart (comic?) bundle",
       "author": "AureliaLeta",
@@ -1113,7 +1115,7 @@
       "author": "Toumin",
       "category": "Nanquim",
       "format": "Tópico",
-      "license": "Krita-Artists · 129 curtidas",
+      "license": "Krita-Artists · 130 curtidas",
       "description": "Hello there! Just want to share a brush I’m very happy with! This is a remake of my old pen by the same name (Usagi pen in 2020), and it was built as fineliner pen in mind, but the…",
       "tags": [
         "{'id': 70, 'name': 'brushes', 'slug': 'brushes'}"
@@ -1801,7 +1803,7 @@
       "author": "D-K-S",
       "category": "Nanquim",
       "format": "Tópico",
-      "license": "Krita-Artists · 74 curtidas",
+      "license": "Krita-Artists · 80 curtidas",
       "description": "Hello everyone, I have created a brush set that simulates Chinese ink wash painting. Here is a preview of some of the brush effects: Inking Brushes and Coloring Brushes Flatting Brushes…",
       "tags": [],
       "download_url": "",
@@ -1872,7 +1874,7 @@
       "author": "Meipol",
       "category": "Pintura",
       "format": "Tópico",
-      "license": "Krita-Artists · 61 curtidas",
+      "license": "Krita-Artists · 62 curtidas",
       "description": "Hello, first time posting here~ I came across this brush online and really liked it. Unfortunately, it was made for Procreate, so I decided to try recreating it for Krita. The original…",
       "tags": [
         "{'id': 70, 'name': 'brushes', 'slug': 'brushes'}"
@@ -2027,7 +2029,7 @@
       "author": "levirznd",
       "category": "Retícula",
       "format": "Tópico",
-      "license": "Krita-Artists · 32 curtidas",
+      "license": "Krita-Artists · 33 curtidas",
       "description": "Hello. This is my first time posting here, so nice to meet you all! (I’ve read the forum guidelines, but please let me know if I am posting this correctly) So, I made these two bundles for…",
       "tags": [
         "{'id': 70, 'name': 'brushes', 'slug': 'brushes'}",
@@ -2177,6 +2179,19 @@
       "preview_url": "https://krita-artists.org/uploads/default/optimized/3X/b/a/bad6a2e924220a77fc4190e792eaa712cbd3827f_2_564x1024.jpeg"
     },
     {
+      "id": "ka-190080",
+      "name": "Arikado Brushes",
+      "author": "Arikado",
+      "category": "Lápis",
+      "format": "Tópico",
+      "license": "Krita-Artists · 14 curtidas",
+      "description": "This is my first time making brushes for Krita; I’m open to any suggestions for new brushes to include in this bundle. For now, the bundle focuses on sketching and line art, but I’ll add…",
+      "tags": [],
+      "download_url": "",
+      "page_url": "https://krita-artists.org/t/arikado-brushes/190080",
+      "preview_url": "https://krita-artists.org/uploads/default/optimized/3X/9/4/940b14ba94e82fa8ec82dccca28d81e025966c18_2_1024x627.png"
+    },
+    {
       "id": "ka-194450",
       "name": "Stingo Pen",
       "author": "stingo",
@@ -2218,19 +2233,6 @@
       "download_url": "",
       "page_url": "https://krita-artists.org/t/kelguys-binary-brush/193480",
       "preview_url": ""
-    },
-    {
-      "id": "ka-190080",
-      "name": "Arikado Brushes",
-      "author": "Arikado",
-      "category": "Lápis",
-      "format": "Tópico",
-      "license": "Krita-Artists · 12 curtidas",
-      "description": "This is my first time making brushes for Krita; I’m open to any suggestions for new brushes to include in this bundle. For now, the bundle focuses on sketching and line art, but I’ll add…",
-      "tags": [],
-      "download_url": "",
-      "page_url": "https://krita-artists.org/t/arikado-brushes/190080",
-      "preview_url": "https://krita-artists.org/uploads/default/optimized/3X/9/4/940b14ba94e82fa8ec82dccca28d81e025966c18_2_1024x627.png"
     },
     {
       "id": "portal-krita-artists-brushes",

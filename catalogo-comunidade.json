@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "source": "https://krita-artists.org/c/resources/brushes-and-bundles/32",
   "stats": {
     "total": 153,
@@ -14,7 +14,7 @@
       "author": "Ramon Miranda",
       "category": "Nanquim",
       "format": ".bundle",
-      "license": "Krita-Artists · 1467 curtidas",
+      "license": "Krita-Artists · 1469 curtidas",
       "description": "Links are available in the video description or in the pinned comment. Enjoy! BRUSHES DOWNLOAD: InkP bundle : PREVIEW: InkT bundle: PREVIEW:",
       "tags": [
         "bundle"
@@ -421,7 +421,7 @@
       "author": "Tiago F.",
       "category": "Nanquim",
       "format": "Tópico",
-      "license": "Krita-Artists · 361 curtidas",
+      "license": "Krita-Artists · 363 curtidas",
       "description": "Update as of 22/09/2026: I managed to take my time into making a new template and adding more resources on how to achieve this effect. I recommend getting textures from , as I can’t…",
       "tags": [
         "{'id': 70, 'name': 'brushes', 'slug': 'brushes'}",
@@ -582,7 +582,7 @@
       "author": "Jeffrey Postma",
       "category": "Pintura",
       "format": "Tópico",
-      "license": "Krita-Artists · 263 curtidas",
+      "license": "Krita-Artists · 264 curtidas",
       "description": "I am a big fan of Clip Studio Paints oil brushes and color mixing system. I love the buttery way in which the paint mixes and the ability to control it with pressure. I have been trying to…",
       "tags": [
         "{'id': 70, 'name': 'brushes', 'slug': 'brushes'}"
@@ -597,7 +597,7 @@
       "author": "Mike",
       "category": "Nanquim",
       "format": "Tópico",
-      "license": "Krita-Artists · 262 curtidas",
+      "license": "Krita-Artists · 263 curtidas",
       "description": "I want to share my try to closely copy Gege Akutami lineart brushes style from manga Jujutsu Kaisen Here is a link:",
       "tags": [
         "{'id': 70, 'name': 'brushes', 'slug': 'brushes'}",
@@ -794,7 +794,7 @@
       "author": "Santos",
       "category": "Pintura",
       "format": "Tópico",
-      "license": "Krita-Artists · 177 curtidas",
+      "license": "Krita-Artists · 178 curtidas",
       "description": "I made three interesting cloud brushes",
       "tags": [],
       "download_url": "",
@@ -894,7 +894,7 @@
       "author": "Jeffrey Postma",
       "category": "Pintura",
       "format": "Tópico",
-      "license": "Krita-Artists · 158 curtidas",
+      "license": "Krita-Artists · 159 curtidas",
       "description": "UPDATE: 2025-06-17 I updated the original brush set to include the additional brushes. I also updated the naming system to be make it easier to sort the brushes or add to a category. It…",
       "tags": [
         "{'id': 70, 'name': 'brushes', 'slug': 'brushes'}",
@@ -947,6 +947,22 @@
       "preview_url": "https://krita-artists.org/uploads/default/optimized/2X/1/10a1425803e5d532bda46ad7848194406f41aeab_2_1024x1024.jpeg"
     },
     {
+      "id": "ka-84691",
+      "name": "Oil brushes for Krita 5",
+      "author": "Manuel",
+      "category": "Pintura",
+      "format": "Tópico",
+      "license": "Krita-Artists · 150 curtidas",
+      "description": "(Update) Update available version 1.1 Hello everyone, I update this post to tell you that thev1.1 version of the brushes is now available, there is also a free version update with the 9…",
+      "tags": [
+        "{'id': 70, 'name': 'brushes', 'slug': 'brushes'}",
+        "{'id': 75, 'name': 'bundles', 'slug': 'bundles'}"
+      ],
+      "download_url": "",
+      "page_url": "https://krita-artists.org/t/oil-brushes-for-krita-5/84691",
+      "preview_url": "https://krita-artists.org/uploads/default/optimized/3X/c/b/cbb8fe5e3d8b4cd3cabfefbd5b5028b2d6b9abda_2_1024x1024.jpeg"
+    },
+    {
       "id": "ka-94084",
       "name": "6 usefull brushes! (lineart already)",
       "author": "Wiktoria Wojtyczka",
@@ -961,22 +977,6 @@
       "download_url": "",
       "page_url": "https://krita-artists.org/t/6-usefull-brushes-lineart-already/94084",
       "preview_url": "https://krita-artists.org/uploads/default/optimized/3X/7/c/7c30e51263029e4e8f05b11b7492c77728969855_2_1024x723.jpeg"
-    },
-    {
-      "id": "ka-84691",
-      "name": "Oil brushes for Krita 5",
-      "author": "Manuel",
-      "category": "Pintura",
-      "format": "Tópico",
-      "license": "Krita-Artists · 149 curtidas",
-      "description": "(Update) Update available version 1.1 Hello everyone, I update this post to tell you that thev1.1 version of the brushes is now available, there is also a free version update with the 9…",
-      "tags": [
-        "{'id': 70, 'name': 'brushes', 'slug': 'brushes'}",
-        "{'id': 75, 'name': 'bundles', 'slug': 'bundles'}"
-      ],
-      "download_url": "",
-      "page_url": "https://krita-artists.org/t/oil-brushes-for-krita-5/84691",
-      "preview_url": "https://krita-artists.org/uploads/default/optimized/3X/c/b/cbb8fe5e3d8b4cd3cabfefbd5b5028b2d6b9abda_2_1024x1024.jpeg"
     },
     {
       "id": "ka-185228",
@@ -1083,7 +1083,7 @@
       "author": "Emil",
       "category": "Pintura",
       "format": "Tópico",
-      "license": "Krita-Artists · 134 curtidas",
+      "license": "Krita-Artists · 135 curtidas",
       "description": "Sharing just a handful of my favourite brushes. Two of them slightly tweaked variants of other brushes. My approach to brush creation isn’t very methodical so I’m sure they could be…",
       "tags": [
         "{'id': 70, 'name': 'brushes', 'slug': 'brushes'}",
@@ -1262,7 +1262,7 @@
       "author": "Ramon Miranda",
       "category": "Lápis",
       "format": "Tópico",
-      "license": "Krita-Artists · 113 curtidas",
+      "license": "Krita-Artists · 114 curtidas",
       "description": "Hi community! If you are looking for the best pencils with a realistic behavior created by me, there we go. I published a long video here The brushes are in the pinned link. and in the…",
       "tags": [
         "{'id': 70, 'name': 'brushes', 'slug': 'brushes'}"
@@ -1669,6 +1669,21 @@
       "preview_url": "https://krita-artists.org/uploads/default/optimized/3X/7/c/7ce8ccc6f3fee50fe37f9333cfcef0e3ac21f7a1_2_1024x576.jpeg"
     },
     {
+      "id": "ka-61458",
+      "name": "Clooms Concept Art Environments Brushes Pack",
+      "author": "Clément",
+      "category": "Pintura",
+      "format": "Tópico",
+      "license": "Krita-Artists · 85 curtidas",
+      "description": "The brushes in this bundle are all hand drawn and contain no photography. They are designed to avoid repetition. Most of them are made to be applied in a selection. The interest is not to…",
+      "tags": [
+        "{'id': 73, 'name': 'textures', 'slug': 'textures'}"
+      ],
+      "download_url": "",
+      "page_url": "https://krita-artists.org/t/clooms-concept-art-environments-brushes-pack/61458",
+      "preview_url": "https://krita-artists.org/uploads/default/optimized/3X/e/d/ed3644b70571835a9460bc92b08af2e30c1fccc0_2_341x1024.jpeg"
+    },
+    {
       "id": "ka-110321",
       "name": "iForce73 - Environments 2.0 - Michelist Re-Pack",
       "author": "Michael Strothotte",
@@ -1710,19 +1725,19 @@
       "preview_url": "https://krita-artists.org/uploads/default/optimized/3X/6/3/634ddc6ade147201e4d78b4ccd3f8532a46b351b_2_1024x935.jpeg"
     },
     {
-      "id": "ka-61458",
-      "name": "Clooms Concept Art Environments Brushes Pack",
-      "author": "Clément",
-      "category": "Pintura",
+      "id": "ka-169482",
+      "name": "Gege Akutami Brush",
+      "author": "hyfa",
+      "category": "Nanquim",
       "format": "Tópico",
       "license": "Krita-Artists · 84 curtidas",
-      "description": "The brushes in this bundle are all hand drawn and contain no photography. They are designed to avoid repetition. Most of them are made to be applied in a selection. The interest is not to…",
+      "description": "Here’s a free recreation of the Jujutsu Kaisen manga artist Gege Akutami’s lineart brush. I think i got it pretty accurate. Download it here. (Google drive)",
       "tags": [
-        "{'id': 73, 'name': 'textures', 'slug': 'textures'}"
+        "{'id': 70, 'name': 'brushes', 'slug': 'brushes'}"
       ],
       "download_url": "",
-      "page_url": "https://krita-artists.org/t/clooms-concept-art-environments-brushes-pack/61458",
-      "preview_url": "https://krita-artists.org/uploads/default/optimized/3X/e/d/ed3644b70571835a9460bc92b08af2e30c1fccc0_2_341x1024.jpeg"
+      "page_url": "https://krita-artists.org/t/gege-akutami-brush/169482",
+      "preview_url": "https://krita-artists.org/uploads/default/original/3X/e/3/e38b984d5137c327da0e601fbe231dd9f4d7ef9f.jpeg"
     },
     {
       "id": "ka-119885",
@@ -1766,21 +1781,6 @@
       "preview_url": "https://krita-artists.org/uploads/default/optimized/3X/3/9/3931af39e3ced1429162a814b2f03dd2939c62fd_2_1024x439.jpeg"
     },
     {
-      "id": "ka-169482",
-      "name": "Gege Akutami Brush",
-      "author": "hyfa",
-      "category": "Nanquim",
-      "format": "Tópico",
-      "license": "Krita-Artists · 83 curtidas",
-      "description": "Here’s a free recreation of the Jujutsu Kaisen manga artist Gege Akutami’s lineart brush. I think i got it pretty accurate. Download it here. (Google drive)",
-      "tags": [
-        "{'id': 70, 'name': 'brushes', 'slug': 'brushes'}"
-      ],
-      "download_url": "",
-      "page_url": "https://krita-artists.org/t/gege-akutami-brush/169482",
-      "preview_url": "https://krita-artists.org/uploads/default/original/3X/e/3/e38b984d5137c327da0e601fbe231dd9f4d7ef9f.jpeg"
-    },
-    {
       "id": "ka-189075",
       "name": "Random experimental brush pack (updated to v1.1)",
       "author": "Manu",
@@ -1803,7 +1803,7 @@
       "author": "D-K-S",
       "category": "Nanquim",
       "format": "Tópico",
-      "license": "Krita-Artists · 80 curtidas",
+      "license": "Krita-Artists · 82 curtidas",
       "description": "Hello everyone, I have created a brush set that simulates Chinese ink wash painting. Here is a preview of some of the brush effects: Inking Brushes and Coloring Brushes Flatting Brushes…",
       "tags": [],
       "download_url": "",
@@ -1905,7 +1905,7 @@
       "author": "Juan Camilo Prada",
       "category": "Nanquim",
       "format": "Tópico",
-      "license": "Krita-Artists · 50 curtidas",
+      "license": "Krita-Artists · 51 curtidas",
       "description": "Hello everyone. I’ve decided to release my brush bundle focused on Manga and Black and White comics creation. You can download it directly here: manga-brush-bundle-v1.0.zip The bundle is…",
       "tags": [
         "{'id': 70, 'name': 'brushes', 'slug': 'brushes'}",
@@ -1921,7 +1921,7 @@
       "author": "PeacockGolden",
       "category": "Pintura",
       "format": "Tópico",
-      "license": "Krita-Artists · 49 curtidas",
+      "license": "Krita-Artists · 50 curtidas",
       "description": "After quite a while, I’m back with some new brushes for you! I was inspired by those CSP/Procreate brushes where the lines gave the drawing more texture, so I did my best to replicate…",
       "tags": [
         "{'id': 70, 'name': 'brushes', 'slug': 'brushes'}",
@@ -1953,7 +1953,7 @@
       "author": "78 - 7aiga",
       "category": "Nanquim",
       "format": "Tópico",
-      "license": "Krita-Artists · 45 curtidas",
+      "license": "Krita-Artists · 46 curtidas",
       "description": "hi all! decided to post some of the brushes i made for myself since i think some other people might enjoy messing around with them download here, google drive 10 brushes total. though the…",
       "tags": [
         "{'id': 70, 'name': 'brushes', 'slug': 'brushes'}",
@@ -2029,7 +2029,7 @@
       "author": "levirznd",
       "category": "Retícula",
       "format": "Tópico",
-      "license": "Krita-Artists · 33 curtidas",
+      "license": "Krita-Artists · 34 curtidas",
       "description": "Hello. This is my first time posting here, so nice to meet you all! (I’ve read the forum guidelines, but please let me know if I am posting this correctly) So, I made these two bundles for…",
       "tags": [
         "{'id': 70, 'name': 'brushes', 'slug': 'brushes'}",
@@ -2135,6 +2135,22 @@
       "preview_url": "https://krita-artists.org/uploads/default/optimized/3X/8/2/82944982bfb9fa68e904cf5d76c6cb59c01520cd_2_1024x1024.jpeg"
     },
     {
+      "id": "ka-194636",
+      "name": "AL Rough Ink Brushes",
+      "author": "AureliaLeta",
+      "category": "Nanquim",
+      "format": "Tópico",
+      "license": "Krita-Artists · 19 curtidas",
+      "description": "Hellow, forum dwellers! This bundle contains 2 Rough Ink Brushes~ Both are very similar, -M- is bigger and -S- is smaller. Smaller one has less texture to it and uses rotation, mostly made…",
+      "tags": [
+        "{'id': 70, 'name': 'brushes', 'slug': 'brushes'}",
+        "{'id': 75, 'name': 'bundles', 'slug': 'bundles'}"
+      ],
+      "download_url": "",
+      "page_url": "https://krita-artists.org/t/al-rough-ink-brushes/194636",
+      "preview_url": "https://krita-artists.org/uploads/default/optimized/3X/b/1/b1a488d69230ad2fd7ada8f6711afd2b1e4d994f_2_1024x699.jpeg"
+    },
+    {
       "id": "ka-192497",
       "name": "Borders and decorative brushes",
       "author": "Limm Limm",
@@ -2150,28 +2166,12 @@
       "preview_url": "https://krita-artists.org/uploads/default/original/3X/5/1/5172c0b439c2b298651ad0d13ab992707c48eaf4.png"
     },
     {
-      "id": "ka-194636",
-      "name": "AL Rough Ink Brushes",
-      "author": "AureliaLeta",
-      "category": "Nanquim",
-      "format": "Tópico",
-      "license": "Krita-Artists · 18 curtidas",
-      "description": "Hellow, forum dwellers! This bundle contains 2 Rough Ink Brushes~ Both are very similar, -M- is bigger and -S- is smaller. Smaller one has less texture to it and uses rotation, mostly made…",
-      "tags": [
-        "{'id': 70, 'name': 'brushes', 'slug': 'brushes'}",
-        "{'id': 75, 'name': 'bundles', 'slug': 'bundles'}"
-      ],
-      "download_url": "",
-      "page_url": "https://krita-artists.org/t/al-rough-ink-brushes/194636",
-      "preview_url": "https://krita-artists.org/uploads/default/optimized/3X/b/1/b1a488d69230ad2fd7ada8f6711afd2b1e4d994f_2_1024x699.jpeg"
-    },
-    {
       "id": "ka-194503",
       "name": "Evan's Stupid Idiot Brush Bundle",
       "author": "Evan",
       "category": "Pintura",
       "format": "Tópico",
-      "license": "Krita-Artists · 16 curtidas",
+      "license": "Krita-Artists · 17 curtidas",
       "description": "Hi, this is my first time posting here. So I wanted to share some brushes i’ve created this year! These are all free to use and modify as you like! Here is a quick drawing i made using…",
       "tags": [],
       "download_url": "",

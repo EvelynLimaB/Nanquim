@@ -156,7 +156,7 @@
       "author": "Maryna Moroz",
       "category": "Pintura",
       "format": ".zip",
-      "license": "Krita-Artists · 132 curtidas",
+      "license": "Krita-Artists · 133 curtidas",
       "description": "It’s finally here! Despite all hurdles and hiccups, the new brush bundle is ready! In this pack, you’ll find 66 brand new brushes for drawing grass, plants and all lively green things 2…",
       "tags": [
         "zip"
@@ -218,7 +218,7 @@
       "author": "Zomhara",
       "category": "Lápis",
       "format": ".bundle",
-      "license": "Krita-Artists · 20 curtidas",
+      "license": "Krita-Artists · 21 curtidas",
       "description": "This is a recreation of this Clip Studio Paint brush. Draw tentacles, tails, and other similarly shaped things with ease. Use this brush during the sketching process to plan out their…",
       "tags": [
         "{'id': 70, 'name': 'brushes', 'slug': 'brushes'}",
@@ -306,7 +306,7 @@
       "author": "Draneria",
       "category": "Pintura",
       "format": "Tópico",
-      "license": "Krita-Artists · 685 curtidas",
+      "license": "Krita-Artists · 686 curtidas",
       "description": "A bundle designed to emulate metallic effects, for Krita. This is my first time making brushes! If anyone tries them out, I’d absolutely love to see your art. These can definitely be…",
       "tags": [
         "{'id': 70, 'name': 'brushes', 'slug': 'brushes'}",
@@ -324,7 +324,7 @@
       "author": "Chess",
       "category": "Nanquim",
       "format": "Tópico",
-      "license": "Krita-Artists · 654 curtidas",
+      "license": "Krita-Artists · 655 curtidas",
       "description": "I made a G pen brush, inspired by one of the brushes I usually use in Clip Studio:",
       "tags": [],
       "download_url": "",
@@ -392,7 +392,7 @@
       "author": "MikhailAsmo",
       "category": "Nanquim",
       "format": "Tópico",
-      "license": "Krita-Artists · 382 curtidas",
+      "license": "Krita-Artists · 383 curtidas",
       "description": "So since I discovered my old brush set was still seeked out by some people I decided to rerelase it with additional brush presets that the original didn’t feature. Here’s the link to the…",
       "tags": [
         "{'id': 70, 'name': 'brushes', 'slug': 'brushes'}",
@@ -433,6 +433,21 @@
       "preview_url": "https://krita-artists.org/uploads/default/optimized/3X/3/c/3cdaa04c7fb4bbcc759194eba470e65b5efbb519_2_819x1024.jpeg"
     },
     {
+      "id": "ka-49716",
+      "name": "Replicating CSP's Nacho-Pen For Krita",
+      "author": "Rui",
+      "category": "Pintura",
+      "format": "Tópico",
+      "license": "Krita-Artists · 339 curtidas",
+      "description": "Is there a way to replicate this brush in krita?I know i cant import directly but i feel a bit lost toggling the settings for brushes in krita",
+      "tags": [
+        "{'id': 70, 'name': 'brushes', 'slug': 'brushes'}"
+      ],
+      "download_url": "",
+      "page_url": "https://krita-artists.org/t/replicating-csps-nacho-pen-for-krita/49716",
+      "preview_url": "https://krita-artists.org/uploads/default/original/3X/9/2/92e56c75bd0da9bef728402afa320c836e963e46.png"
+    },
+    {
       "id": "ka-79814",
       "name": "Lur Noise's (that's me) brush pack",
       "author": "lurnoise",
@@ -447,21 +462,6 @@
       "download_url": "",
       "page_url": "https://krita-artists.org/t/lur-noises-thats-me-brush-pack/79814",
       "preview_url": "https://krita-artists.org/uploads/default/optimized/3X/5/f/5f00e9cfb00b0f5872b881094fe287b836da3fd6_2_1024x1024.jpeg"
-    },
-    {
-      "id": "ka-49716",
-      "name": "Replicating CSP's Nacho-Pen For Krita",
-      "author": "Rui",
-      "category": "Pintura",
-      "format": "Tópico",
-      "license": "Krita-Artists · 338 curtidas",
-      "description": "Is there a way to replicate this brush in krita?I know i cant import directly but i feel a bit lost toggling the settings for brushes in krita",
-      "tags": [
-        "{'id': 70, 'name': 'brushes', 'slug': 'brushes'}"
-      ],
-      "download_url": "",
-      "page_url": "https://krita-artists.org/t/replicating-csps-nacho-pen-for-krita/49716",
-      "preview_url": "https://krita-artists.org/uploads/default/original/3X/9/2/92e56c75bd0da9bef728402afa320c836e963e46.png"
     },
     {
       "id": "ka-60632",
@@ -659,7 +659,7 @@
       "author": "SpaghetMeNot",
       "category": "Pintura",
       "format": "Tópico",
-      "license": "Krita-Artists · 239 curtidas",
+      "license": "Krita-Artists · 240 curtidas",
       "description": "In an attempt to give back a little I’ve released a brush pack of all my custom “hard” brushes. Hopefully its useful to someone, have a great day!",
       "tags": [],
       "download_url": "",
@@ -736,7 +736,7 @@
       "author": "Alba Fox",
       "category": "Nanquim",
       "format": "Tópico",
-      "license": "Krita-Artists · 190 curtidas",
+      "license": "Krita-Artists · 191 curtidas",
       "description": "Alba Lineart I created a brush pack for Krita because I wasn’t happy with my current brushes. This pack is based on a larger, older pack I had planned to release, but all my Krita data was…",
       "tags": [
         "{'id': 70, 'name': 'brushes', 'slug': 'brushes'}",
@@ -752,7 +752,7 @@
       "author": "Georg",
       "category": "Lápis",
       "format": "Tópico",
-      "license": "Krita-Artists · 189 curtidas",
+      "license": "Krita-Artists · 190 curtidas",
       "description": "Hello there. I’ve been experimenting quiet a bit with Kritas brush engine and made some stuff I’m quiet happy with. I say stuff but I pretty much just use a single brush for everything I…",
       "tags": [
         "{'id': 70, 'name': 'brushes', 'slug': 'brushes'}",
@@ -802,6 +802,22 @@
       "preview_url": "https://krita-artists.org/uploads/default/optimized/3X/c/6/c66389e0a4e2305d4e70d8261570c0e930ee886b_2_1024x578.jpeg"
     },
     {
+      "id": "ka-169898",
+      "name": "Linear Hatching Brushpack",
+      "author": "kibble",
+      "category": "Retícula",
+      "format": "Tópico",
+      "license": "Krita-Artists · 178 curtidas",
+      "description": "Created some linear hatching brushes after some struggle and decided to share for people who are also lazy to hatch manually like me. For people who play ROBLOX and find that their drawing…",
+      "tags": [
+        "{'id': 70, 'name': 'brushes', 'slug': 'brushes'}",
+        "{'id': 75, 'name': 'bundles', 'slug': 'bundles'}"
+      ],
+      "download_url": "",
+      "page_url": "https://krita-artists.org/t/linear-hatching-brushpack/169898",
+      "preview_url": "https://krita-artists.org/uploads/default/optimized/3X/5/7/572c99d4e6e2e4f8813cfb57b8d7e310fd4bd23e_2_1023x724.jpeg"
+    },
+    {
       "id": "ka-89427",
       "name": "InkkSUNA's Prismatic brush bundle (free)",
       "author": "Inkk",
@@ -816,22 +832,6 @@
       "download_url": "",
       "page_url": "https://krita-artists.org/t/inkksunas-prismatic-brush-bundle-free/89427",
       "preview_url": "https://krita-artists.org/uploads/default/optimized/3X/b/0/b0ab0644462800aff85476ec5781c88dd163f315_2_673x1024.jpeg"
-    },
-    {
-      "id": "ka-169898",
-      "name": "Linear Hatching Brushpack",
-      "author": "kibble",
-      "category": "Retícula",
-      "format": "Tópico",
-      "license": "Krita-Artists · 177 curtidas",
-      "description": "Created some linear hatching brushes after some struggle and decided to share for people who are also lazy to hatch manually like me. For people who play ROBLOX and find that their drawing…",
-      "tags": [
-        "{'id': 70, 'name': 'brushes', 'slug': 'brushes'}",
-        "{'id': 75, 'name': 'bundles', 'slug': 'bundles'}"
-      ],
-      "download_url": "",
-      "page_url": "https://krita-artists.org/t/linear-hatching-brushpack/169898",
-      "preview_url": "https://krita-artists.org/uploads/default/optimized/3X/5/7/572c99d4e6e2e4f8813cfb57b8d7e310fd4bd23e_2_1023x724.jpeg"
     },
     {
       "id": "ka-56626",
@@ -1301,6 +1301,19 @@
       "preview_url": "https://krita-artists.org/uploads/default/optimized/3X/7/b/7bb2c64dec5e74916503d21336a847e52c443c3c_2_1024x1016.jpeg"
     },
     {
+      "id": "ka-120746",
+      "name": "\"WhiteBear's Brush Arsenal | The Secret Behind My 4-Year-Old Brushes Revealed!\"",
+      "author": "WhiteBear Fx",
+      "category": "Lápis",
+      "format": "Tópico",
+      "license": "Krita-Artists · 110 curtidas",
+      "description": "「WhiteBear Fx Brush Pack」 “16 handcrafted brushes, refined over 4 years!” Multi-Style Versatility Perfect for anime, painting, sketching & more! Optimized for Flow My personal go-to…",
+      "tags": [],
+      "download_url": "",
+      "page_url": "https://krita-artists.org/t/whitebears-brush-arsenal-the-secret-behind-my-4-year-old-brushes-revealed/120746",
+      "preview_url": "https://krita-artists.org/uploads/default/optimized/3X/0/1/0123218583935551e0c44cde422f5c37141ff03f_2_1024x591.jpeg"
+    },
+    {
       "id": "ka-15634",
       "name": "Zoldyako's Themes for Krita v2",
       "author": "Zoldyako",
@@ -1312,19 +1325,6 @@
       "download_url": "",
       "page_url": "https://krita-artists.org/t/zoldyakos-themes-for-krita-v2/15634",
       "preview_url": "https://krita-artists.org/uploads/default/original/3X/c/3/c37672430a008369e60fa4a74c9e000021d1780f.gif"
-    },
-    {
-      "id": "ka-120746",
-      "name": "\"WhiteBear's Brush Arsenal | The Secret Behind My 4-Year-Old Brushes Revealed!\"",
-      "author": "WhiteBear Fx",
-      "category": "Lápis",
-      "format": "Tópico",
-      "license": "Krita-Artists · 109 curtidas",
-      "description": "「WhiteBear Fx Brush Pack」 “16 handcrafted brushes, refined over 4 years!” Multi-Style Versatility Perfect for anime, painting, sketching & more! Optimized for Flow My personal go-to…",
-      "tags": [],
-      "download_url": "",
-      "page_url": "https://krita-artists.org/t/whitebears-brush-arsenal-the-secret-behind-my-4-year-old-brushes-revealed/120746",
-      "preview_url": "https://krita-artists.org/uploads/default/optimized/3X/0/1/0123218583935551e0c44cde422f5c37141ff03f_2_1024x591.jpeg"
     },
     {
       "id": "ka-41203",
@@ -1340,6 +1340,19 @@
       "preview_url": "https://krita-artists.org/uploads/default/optimized/3X/5/e/5e8302ba2632b63ec062e602432c63249c02034d_2_1024x576.jpeg"
     },
     {
+      "id": "ka-50108",
+      "name": "Jarry H. Line brush set",
+      "author": "KleinLantern",
+      "category": "Nanquim",
+      "format": "Tópico",
+      "license": "Krita-Artists · 107 curtidas",
+      "description": "Hello, I’m really intrigued by the Jarry H. brushes in this link But it seems the page is down. Would anyone be able to share them?",
+      "tags": [],
+      "download_url": "",
+      "page_url": "https://krita-artists.org/t/jarry-h-line-brush-set/50108",
+      "preview_url": "https://krita-artists.org/uploads/default/optimized/3X/d/8/d8a3ddf06d0c93b520492b6938ecb384cbbb4cee_2_1024x713.jpeg"
+    },
+    {
       "id": "ka-92064",
       "name": "I made a hollow brush",
       "author": "Vineyo",
@@ -1351,19 +1364,6 @@
       "download_url": "",
       "page_url": "https://krita-artists.org/t/i-made-a-hollow-brush/92064",
       "preview_url": "https://krita-artists.org/uploads/default/original/3X/8/9/89415f1700e13f7d8ff4b9c298a6b135b73065c7.png"
-    },
-    {
-      "id": "ka-50108",
-      "name": "Jarry H. Line brush set",
-      "author": "KleinLantern",
-      "category": "Nanquim",
-      "format": "Tópico",
-      "license": "Krita-Artists · 106 curtidas",
-      "description": "Hello, I’m really intrigued by the Jarry H. brushes in this link But it seems the page is down. Would anyone be able to share them?",
-      "tags": [],
-      "download_url": "",
-      "page_url": "https://krita-artists.org/t/jarry-h-line-brush-set/50108",
-      "preview_url": "https://krita-artists.org/uploads/default/optimized/3X/d/8/d8a3ddf06d0c93b520492b6938ecb384cbbb4cee_2_1024x713.jpeg"
     },
     {
       "id": "ka-184267",
@@ -1864,7 +1864,7 @@
       "author": "Meipol",
       "category": "Pintura",
       "format": "Tópico",
-      "license": "Krita-Artists · 64 curtidas",
+      "license": "Krita-Artists · 65 curtidas",
       "description": "Hello, first time posting here~ I came across this brush online and really liked it. Unfortunately, it was made for Procreate, so I decided to try recreating it for Krita. The original…",
       "tags": [
         "{'id': 70, 'name': 'brushes', 'slug': 'brushes'}"
@@ -1967,6 +1967,35 @@
       "preview_url": "https://krita-artists.org/uploads/default/original/3X/9/c/9ce8a70b62cd074d0d5c97b4c4349aaff266540f.jpeg"
     },
     {
+      "id": "ka-188324",
+      "name": "\"Group of people\" brush",
+      "author": "asy133",
+      "category": "Pintura",
+      "format": "Tópico",
+      "license": "Krita-Artists · 44 curtidas",
+      "description": "Finally I was able to make brushes The brush is a group of random people, the first with details and the other without I hope someone benefits from it, especially since it took me some…",
+      "tags": [],
+      "download_url": "",
+      "page_url": "https://krita-artists.org/t/group-of-people-brush/188324",
+      "preview_url": "https://krita-artists.org/uploads/default/original/3X/c/f/cfff1f98ecbecbde0f993b59a6d8c904566de8be.jpeg"
+    },
+    {
+      "id": "ka-145413",
+      "name": "Ultimate krita fur brushes vol 3",
+      "author": "Bubba",
+      "category": "Pintura",
+      "format": "Tópico",
+      "license": "Krita-Artists · 43 curtidas",
+      "description": "Heres Vol 3. My motto is you can never have to much brushes. lol ULTIMATE KRITA FUR BRUSHES VOL 3 I have included a video demo of most of the brushes. If you happen to have 26 minutes of…",
+      "tags": [
+        "{'id': 70, 'name': 'brushes', 'slug': 'brushes'}",
+        "{'id': 75, 'name': 'bundles', 'slug': 'bundles'}"
+      ],
+      "download_url": "",
+      "page_url": "https://krita-artists.org/t/ultimate-krita-fur-brushes-vol-3/145413",
+      "preview_url": "https://krita-artists.org/uploads/default/optimized/3X/c/9/c9d052284e8c582c976e27b5181890136a1131ec_2_1024x576.jpeg"
+    },
+    {
       "id": "ka-193721",
       "name": "78's chalkpen",
       "author": "78 - 7aiga",
@@ -1981,35 +2010,6 @@
       "download_url": "",
       "page_url": "https://krita-artists.org/t/78s-chalkpen/193721",
       "preview_url": "https://krita-artists.org/uploads/default/optimized/3X/d/6/d6067e9a4d0159ecabcb54f855ed8b6639217ec2_2_1024x723.jpeg"
-    },
-    {
-      "id": "ka-188324",
-      "name": "\"Group of people\" brush",
-      "author": "asy133",
-      "category": "Pintura",
-      "format": "Tópico",
-      "license": "Krita-Artists · 43 curtidas",
-      "description": "Finally I was able to make brushes The brush is a group of random people, the first with details and the other without I hope someone benefits from it, especially since it took me some…",
-      "tags": [],
-      "download_url": "",
-      "page_url": "https://krita-artists.org/t/group-of-people-brush/188324",
-      "preview_url": "https://krita-artists.org/uploads/default/original/3X/c/f/cfff1f98ecbecbde0f993b59a6d8c904566de8be.jpeg"
-    },
-    {
-      "id": "ka-145413",
-      "name": "Ultimate krita fur brushes vol 3",
-      "author": "Bubba",
-      "category": "Pintura",
-      "format": "Tópico",
-      "license": "Krita-Artists · 42 curtidas",
-      "description": "Heres Vol 3. My motto is you can never have to much brushes. lol ULTIMATE KRITA FUR BRUSHES VOL 3 I have included a video demo of most of the brushes. If you happen to have 26 minutes of…",
-      "tags": [
-        "{'id': 70, 'name': 'brushes', 'slug': 'brushes'}",
-        "{'id': 75, 'name': 'bundles', 'slug': 'bundles'}"
-      ],
-      "download_url": "",
-      "page_url": "https://krita-artists.org/t/ultimate-krita-fur-brushes-vol-3/145413",
-      "preview_url": "https://krita-artists.org/uploads/default/optimized/3X/c/9/c9d052284e8c582c976e27b5181890136a1131ec_2_1024x576.jpeg"
     },
     {
       "id": "ka-194459",
@@ -2033,7 +2033,7 @@
       "author": "Adam Carda",
       "category": "Nanquim",
       "format": "Tópico",
-      "license": "Krita-Artists · 34 curtidas",
+      "license": "Krita-Artists · 35 curtidas",
       "description": "Brush pack download: I tried creating brushes where every stroke contains tiny imperfections, giving them an organic feel. While Krita’s engine is quite flexible, it certainly isn’t…",
       "tags": [],
       "download_url": "",
@@ -2062,7 +2062,7 @@
       "author": "Narklos",
       "category": "Pintura",
       "format": "Tópico",
-      "license": "Krita-Artists · 28 curtidas",
+      "license": "Krita-Artists · 29 curtidas",
       "description": "Hey everyone! I’ve been using this site for a while and felt it was finally time to give a little something back. I’ve made a set of six blending brushes! They each behave a little…",
       "tags": [
         "{'id': 70, 'name': 'brushes', 'slug': 'brushes'}",
@@ -2165,6 +2165,21 @@
       "preview_url": "https://krita-artists.org/uploads/default/original/3X/5/1/5172c0b439c2b298651ad0d13ab992707c48eaf4.png"
     },
     {
+      "id": "ka-195699",
+      "name": "\"Essentials\" brush bundle for Krita",
+      "author": "Maryna Moroz",
+      "category": "Pintura",
+      "format": "Tópico",
+      "license": "Krita-Artists · 16 curtidas",
+      "description": "Hi all This year’s Brushtober stopped by my door to just “ask a quick question”, but was made to wait in line for its turn! And the wait is finally over! I’ve often been asked where to…",
+      "tags": [
+        "{'id': 70, 'name': 'brushes', 'slug': 'brushes'}"
+      ],
+      "download_url": "",
+      "page_url": "https://krita-artists.org/t/essentials-brush-bundle-for-krita/195699",
+      "preview_url": "https://krita-artists.org/uploads/default/original/3X/f/2/f2fb878d99cc2a45b8f6bab256ff5703a36e4d5b.jpeg"
+    },
+    {
       "id": "ka-190080",
       "name": "Arikado Brushes",
       "author": "Arikado",
@@ -2206,21 +2221,6 @@
       "download_url": "",
       "page_url": "https://krita-artists.org/t/11-12-2026-brush-bundle-1/193736",
       "preview_url": "https://krita-artists.org/uploads/default/original/3X/e/9/e9a885bdf1c01f571a014baa05a68d0d9643fc83.png"
-    },
-    {
-      "id": "ka-195699",
-      "name": "\"Essentials\" brush bundle for Krita",
-      "author": "Maryna Moroz",
-      "category": "Pintura",
-      "format": "Tópico",
-      "license": "Krita-Artists · 13 curtidas",
-      "description": "Hi all This year’s Brushtober stopped by my door to just “ask a quick question”, but was made to wait in line for its turn! And the wait is finally over! I’ve often been asked where to…",
-      "tags": [
-        "{'id': 70, 'name': 'brushes', 'slug': 'brushes'}"
-      ],
-      "download_url": "",
-      "page_url": "https://krita-artists.org/t/essentials-brush-bundle-for-krita/195699",
-      "preview_url": "https://krita-artists.org/uploads/default/original/3X/f/2/f2fb878d99cc2a45b8f6bab256ff5703a36e4d5b.jpeg"
     },
     {
       "id": "ka-195035",

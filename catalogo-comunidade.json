@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "source": "https://krita-artists.org/c/resources/brushes-and-bundles/32",
   "stats": {
     "total": 153,
@@ -29,7 +29,7 @@
       "author": "Ramon Miranda",
       "category": "Lápis",
       "format": ".zip",
-      "license": "Krita-Artists · 1224 curtidas",
+      "license": "Krita-Artists · 1226 curtidas",
       "description": "Because you need to feel the plaseure to draw. They are soft and very easy to use. UPDATE 8/2026 NEW 40 BRUSH BUNDLE AND V3 INTRO VIDEO: DOWNLOAD: DOWNLOAD Brushes, PDF with user guide…",
       "tags": [
         "{'id': 70, 'name': 'brushes', 'slug': 'brushes'}",
@@ -263,7 +263,7 @@
       "author": "Pesi",
       "category": "Nanquim",
       "format": "Tópico",
-      "license": "Krita-Artists · 1061 curtidas",
+      "license": "Krita-Artists · 1062 curtidas",
       "description": "Here is Gumroad link to download free set of watercolor brushes. Soon I will show some examples how they work.",
       "tags": [],
       "download_url": "",
@@ -340,7 +340,7 @@
       "author": "Chess",
       "category": "Nanquim",
       "format": "Tópico",
-      "license": "Krita-Artists · 660 curtidas",
+      "license": "Krita-Artists · 663 curtidas",
       "description": "I made a G pen brush, inspired by one of the brushes I usually use in Clip Studio:",
       "tags": [],
       "download_url": "",
@@ -366,7 +366,7 @@
       "author": "Wincenty Aster Kocima",
       "category": "Nanquim",
       "format": "Tópico",
-      "license": "Krita-Artists · 461 curtidas",
+      "license": "Krita-Artists · 462 curtidas",
       "description": "Another highlight that I haven’t seen be talked about; Null! On their itch.io , they have a big set of collections with textures and brushes. Link —> Some previews pulled from their itch…",
       "tags": [
         "{'id': 70, 'name': 'brushes', 'slug': 'brushes'}",
@@ -513,7 +513,7 @@
       "author": "echolessowl",
       "category": "Nanquim",
       "format": "Tópico",
-      "license": "Krita-Artists · 298 curtidas",
+      "license": "Krita-Artists · 299 curtidas",
       "description": "Val’s awesome realistic ink pen!!! UPDATE Version 2 Supports whatever colors you like! For ‘realistic’ ink tones, it’s best to use values around here: hope you enjoy! feel free to throw a…",
       "tags": [
         "{'id': 70, 'name': 'brushes', 'slug': 'brushes'}"
@@ -763,6 +763,19 @@
       "preview_url": "https://krita-artists.org/uploads/default/optimized/3X/d/d/dd3723f9d06aaefb05cb0411ae44b73f1934965b_2_819x1024.jpeg"
     },
     {
+      "id": "ka-92057",
+      "name": "Glitter gel pens .°˖✧",
+      "author": "Nyxie",
+      "category": "Pintura",
+      "format": "Tópico",
+      "license": "Krita-Artists · 193 curtidas",
+      "description": "I’ve had this weird thought of what if digital glitter pens were a thing?? inspired by gelly roll stardust pens. this is an experimental brush",
+      "tags": [],
+      "download_url": "",
+      "page_url": "https://krita-artists.org/t/glitter-gel-pens/92057",
+      "preview_url": "https://krita-artists.org/uploads/default/optimized/3X/e/0/e0c3ece5f925aad4bfe0da83162fa68981b95178_2_913x1024.jpeg"
+    },
+    {
       "id": "ka-144378",
       "name": "Apes Sketching Brush",
       "author": "Georg",
@@ -777,19 +790,6 @@
       "download_url": "",
       "page_url": "https://krita-artists.org/t/apes-sketching-brush/144378",
       "preview_url": "https://krita-artists.org/uploads/default/optimized/3X/e/c/ecceafb4eec5ab7219d18f4e71c435441b563475_2_1024x597.jpeg"
-    },
-    {
-      "id": "ka-92057",
-      "name": "Glitter gel pens .°˖✧",
-      "author": "Nyxie",
-      "category": "Pintura",
-      "format": "Tópico",
-      "license": "Krita-Artists · 190 curtidas",
-      "description": "I’ve had this weird thought of what if digital glitter pens were a thing?? inspired by gelly roll stardust pens. this is an experimental brush",
-      "tags": [],
-      "download_url": "",
-      "page_url": "https://krita-artists.org/t/glitter-gel-pens/92057",
-      "preview_url": "https://krita-artists.org/uploads/default/optimized/3X/e/0/e0c3ece5f925aad4bfe0da83162fa68981b95178_2_913x1024.jpeg"
     },
     {
       "id": "ka-50772",
@@ -826,7 +826,7 @@
       "author": "Santos",
       "category": "Pintura",
       "format": "Tópico",
-      "license": "Krita-Artists · 178 curtidas",
+      "license": "Krita-Artists · 179 curtidas",
       "description": "I made three interesting cloud brushes",
       "tags": [],
       "download_url": "",
@@ -1146,7 +1146,7 @@
       "author": "Awez",
       "category": "Pintura",
       "format": "Tópico",
-      "license": "Krita-Artists · 126 curtidas",
+      "license": "Krita-Artists · 127 curtidas",
       "description": "One year after my previous brush back, I’ve returned to release: AWEZ BRUSH BUNDLE BONANZA Featuring: 23 New and/or improved brushes! Featuring all original brush tips created by hand and…",
       "tags": [
         "{'id': 70, 'name': 'brushes', 'slug': 'brushes'}",
@@ -1178,7 +1178,7 @@
       "author": "Awez",
       "category": "Pintura",
       "format": "Tópico",
-      "license": "Krita-Artists · 124 curtidas",
+      "license": "Krita-Artists · 125 curtidas",
       "description": "I’ve returned (yet again) to present to you 6 all new brushes for Krita! The goal this time around was to limit myself to just 6 versatile brushes which cover the basic needs of digital…",
       "tags": [
         "{'id': 70, 'name': 'brushes', 'slug': 'brushes'}"

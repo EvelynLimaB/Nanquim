@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "source": "https://krita-artists.org/c/resources/brushes-and-bundles/32",
   "stats": {
     "total": 153,
@@ -234,7 +234,7 @@
       "author": "D-K-S",
       "category": "Pintura",
       "format": ".bundle",
-      "license": "Krita-Artists · 23 curtidas",
+      "license": "Krita-Artists · 26 curtidas",
       "description": "Recently, I keep seeing brushes online where the center is darkest and the ends fade back to the original color, so I made a set for Krita too. There are four brushes in total: some have…",
       "tags": [
         "bundle"
@@ -381,7 +381,7 @@
       "author": "Wincenty Aster Kocima",
       "category": "Nanquim",
       "format": "Tópico",
-      "license": "Krita-Artists · 474 curtidas",
+      "license": "Krita-Artists · 475 curtidas",
       "description": "Another highlight that I haven’t seen be talked about; Null! On their itch.io , they have a big set of collections with textures and brushes. Link —> Some previews pulled from their itch…",
       "tags": [
         "{'id': 70, 'name': 'brushes', 'slug': 'brushes'}",
@@ -410,7 +410,7 @@
       "author": "mdfm28",
       "category": "Lápis",
       "format": "Tópico",
-      "license": "Krita-Artists · 407 curtidas",
+      "license": "Krita-Artists · 409 curtidas",
       "description": "I made this single brush preset that I use for casual sketching. This supposed to imitate the look and feel of cheap ballpoint pen that I commonly use. This brush uses multiply blending…",
       "tags": [],
       "download_url": "",
@@ -645,7 +645,7 @@
       "author": "Awez",
       "category": "Pintura",
       "format": "Tópico",
-      "license": "Krita-Artists · 261 curtidas",
+      "license": "Krita-Artists · 262 curtidas",
       "description": "I’ve returned (yet again (yet again)) to present to you 6 new flat brushes for Krita! Including: -Flat Dry Brush -Flat Rough Shader -Flat Rough Wash -Flat Shader -Flat Standard -Flat…",
       "tags": [
         "{'id': 70, 'name': 'brushes', 'slug': 'brushes'}",
@@ -716,7 +716,7 @@
       "author": "Wincenty Aster Kocima",
       "category": "Pintura",
       "format": "Tópico",
-      "license": "Krita-Artists · 220 curtidas",
+      "license": "Krita-Artists · 221 curtidas",
       "description": "Main post overhaul; click the orange pen near the date to see older versions of this post! A little demo of a few, select brushes! Welcome to a tiny big resource bundle I’ve been working…",
       "tags": [
         "{'id': 70, 'name': 'brushes', 'slug': 'brushes'}",
@@ -1130,7 +1130,7 @@
       "author": "pixelglade",
       "category": "Pintura",
       "format": "Tópico",
-      "license": "Krita-Artists · 135 curtidas",
+      "license": "Krita-Artists · 136 curtidas",
       "description": "Hi everyone, I made a Krita pixel art brush set which is based on one I made for Clip Studio Paint some years ago. It is designed to emulate patterns seen in retro games like FM-Towns…",
       "tags": [
         "{'id': 70, 'name': 'brushes', 'slug': 'brushes'}",
@@ -1588,7 +1588,7 @@
       ],
       "download_url": "",
       "page_url": "https://krita-artists.org/t/random-experimental-brush-pack-updated-to-v1-1/189075",
-      "preview_url": "https://krita-artists.org/uploads/default/original/3X/8/c/8c0f6f7fe52d1111b78ce3b22dc929dba7830dae.jpeg"
+      "preview_url": "https://krita-artists.org/uploads/default/optimized/4X/0/3/c/03c522869d20bba0e7c09454d30b3d81fd869efa_2_869x1024.jpeg"
     },
     {
       "id": "ka-54324",
@@ -1776,6 +1776,22 @@
       "preview_url": "https://krita-artists.org/uploads/default/optimized/3X/b/1/b10e802f341b21a54c29b12e5c97a54ebd02fe8d_2_1024x428.png"
     },
     {
+      "id": "ka-194829",
+      "name": "Rake Brushes!",
+      "author": "PeacockGolden",
+      "category": "Pintura",
+      "format": "Tópico",
+      "license": "Krita-Artists · 86 curtidas",
+      "description": "After quite a while, I’m back with some new brushes for you! I was inspired by those CSP/Procreate brushes where the lines gave the drawing more texture, so I did my best to replicate…",
+      "tags": [
+        "{'id': 70, 'name': 'brushes', 'slug': 'brushes'}",
+        "{'id': 75, 'name': 'bundles', 'slug': 'bundles'}"
+      ],
+      "download_url": "",
+      "page_url": "https://krita-artists.org/t/rake-brushes/194829",
+      "preview_url": "https://krita-artists.org/uploads/default/optimized/3X/1/c/1c3628eb1dfe02c4aada6fb83bd96170e24a0a5b_2_1024x718.jpeg"
+    },
+    {
       "id": "ka-28036",
       "name": "Graphite brushes for the new pattern blend modes",
       "author": "Heikki Ulmanen",
@@ -1830,37 +1846,6 @@
       "download_url": "",
       "page_url": "https://krita-artists.org/t/realistic-ish-pencil-brush/119885",
       "preview_url": "https://krita-artists.org/uploads/default/optimized/3X/7/f/7f4f3f77f5e40887388d98224c14208c0ca3a692_2_1024x768.jpeg"
-    },
-    {
-      "id": "ka-148429",
-      "name": "LO/Genga Brushes",
-      "author": "Emiri (Digi_Ani)",
-      "category": "Pintura",
-      "format": "Tópico",
-      "license": "Krita-Artists · 85 curtidas",
-      "description": "I made an LO/Genga Brush Set for animation hope you like them ;3 (Signalis) you can get it here: UPDATED: Download: Release V1.1 · baqirsaq/Animation-Krita-Brushes · GitHub",
-      "tags": [
-        "{'id': 70, 'name': 'brushes', 'slug': 'brushes'}"
-      ],
-      "download_url": "",
-      "page_url": "https://krita-artists.org/t/lo-genga-brushes/148429",
-      "preview_url": "https://krita-artists.org/uploads/default/original/3X/e/4/e485d8d3c0f33b2ad89daf44f4c361bcf058a872.png"
-    },
-    {
-      "id": "ka-194829",
-      "name": "Rake Brushes!",
-      "author": "PeacockGolden",
-      "category": "Pintura",
-      "format": "Tópico",
-      "license": "Krita-Artists · 85 curtidas",
-      "description": "After quite a while, I’m back with some new brushes for you! I was inspired by those CSP/Procreate brushes where the lines gave the drawing more texture, so I did my best to replicate…",
-      "tags": [
-        "{'id': 70, 'name': 'brushes', 'slug': 'brushes'}",
-        "{'id': 75, 'name': 'bundles', 'slug': 'bundles'}"
-      ],
-      "download_url": "",
-      "page_url": "https://krita-artists.org/t/rake-brushes/194829",
-      "preview_url": "https://krita-artists.org/uploads/default/optimized/3X/1/c/1c3628eb1dfe02c4aada6fb83bd96170e24a0a5b_2_1024x718.jpeg"
     },
     {
       "id": "ka-123557",
@@ -2026,25 +2011,12 @@
       "preview_url": "https://krita-artists.org/uploads/default/original/3X/c/f/cfff1f98ecbecbde0f993b59a6d8c904566de8be.jpeg"
     },
     {
-      "id": "ka-128985",
-      "name": "I want to present to you: ABluSkittle's Free Krita Brush Collection - 2023 and 2025",
-      "author": "Michael Strothotte",
-      "category": "Pintura",
-      "format": "Tópico",
-      "license": "Krita-Artists · 42 curtidas",
-      "description": "ABluSkittle seems to be an active supporter of the Krita community, because here is the next bundle they offer free of charge. ABluSkittle describes it this way: You can get it from here…",
-      "tags": [],
-      "download_url": "",
-      "page_url": "https://krita-artists.org/t/i-want-to-present-to-you-abluskittles-free-krita-brush-collection-2023-and-2025/128985",
-      "preview_url": "https://krita-artists.org/uploads/default/optimized/3X/f/1/f139188a5cc9bcc237887c18ee480cc8c23d93f6_2_1024x844.webp"
-    },
-    {
       "id": "ka-190094",
       "name": "iNvZbK's iNvZbrushes Pack # 1",
       "author": "iNvZbK",
       "category": "Nanquim",
       "format": "Tópico",
-      "license": "Krita-Artists · 42 curtidas",
+      "license": "Krita-Artists · 44 curtidas",
       "description": "iNvZbrush pack # 1: Random brushes, and patterns I made fO FUUUN dEmO ZkEtChEz: dA LiiiinK: Me SoCIaLz: Instagram (where I mainly post ) Brushes:200 Brush tips: 70 Patterns: 8 All brushes…",
       "tags": [
         "{'id': 70, 'name': 'brushes', 'slug': 'brushes'}",
@@ -2053,6 +2025,19 @@
       "download_url": "",
       "page_url": "https://krita-artists.org/t/invzbks-invzbrushes-pack-1/190094",
       "preview_url": "https://krita-artists.org/uploads/default/original/3X/6/f/6f49d9bb285187e7964c321a933fa795d18f30ab.jpeg"
+    },
+    {
+      "id": "ka-128985",
+      "name": "I want to present to you: ABluSkittle's Free Krita Brush Collection - 2023 and 2025",
+      "author": "Michael Strothotte",
+      "category": "Pintura",
+      "format": "Tópico",
+      "license": "Krita-Artists · 43 curtidas",
+      "description": "ABluSkittle seems to be an active supporter of the Krita community, because here is the next bundle they offer free of charge. ABluSkittle describes it this way: You can get it from here…",
+      "tags": [],
+      "download_url": "",
+      "page_url": "https://krita-artists.org/t/i-want-to-present-to-you-abluskittles-free-krita-brush-collection-2023-and-2025/128985",
+      "preview_url": "https://krita-artists.org/uploads/default/optimized/3X/f/1/f139188a5cc9bcc237887c18ee480cc8c23d93f6_2_1024x844.webp"
     },
     {
       "id": "ka-194459",
@@ -2119,6 +2104,22 @@
       "preview_url": "https://krita-artists.org/uploads/default/optimized/3X/3/1/3149da4fffe9c1cae76293f83c6d02ead7d31a64_2_1024x1024.jpeg"
     },
     {
+      "id": "ka-115522",
+      "name": "Rainbow brushes (and a skrungly one)",
+      "author": "Moaho",
+      "category": "Pintura",
+      "format": "Tópico",
+      "license": "Krita-Artists · 28 curtidas",
+      "description": "Hello, I’ve been experimenting a bit with brushes, and I decided to test making and sharing them as a brush bundle too. There is one brush that’s a bit more… skrungly in texture, and four…",
+      "tags": [
+        "{'id': 70, 'name': 'brushes', 'slug': 'brushes'}",
+        "{'id': 75, 'name': 'bundles', 'slug': 'bundles'}"
+      ],
+      "download_url": "",
+      "page_url": "https://krita-artists.org/t/rainbow-brushes-and-a-skrungly-one/115522",
+      "preview_url": "https://krita-artists.org/uploads/default/original/3X/a/2/a2ec19ff6a2eafb7348e32f1030cac5437e52bd5.jpeg"
+    },
+    {
       "id": "ka-195699",
       "name": "\"Essentials\" brush bundle for Krita",
       "author": "Maryna Moroz",
@@ -2179,27 +2180,12 @@
       "preview_url": "https://krita-artists.org/uploads/default/optimized/3X/b/1/b1a488d69230ad2fd7ada8f6711afd2b1e4d994f_2_1024x699.jpeg"
     },
     {
-      "id": "ka-192497",
-      "name": "Borders and decorative brushes",
-      "author": "Limm Limm",
-      "category": "Pintura",
-      "format": "Tópico",
-      "license": "Krita-Artists · 20 curtidas",
-      "description": "Brushes – A collection of frame designs, borders, and decorative brushes. Features: 1 File Brush Tip 1 File Brush Present 1 PNG 30 Frame Brushes Free Easy to Use Clean Icons Pen & Mouse…",
-      "tags": [
-        "{'id': 114, 'name': 'payment-required', 'slug': 'payment-required'}"
-      ],
-      "download_url": "",
-      "page_url": "https://krita-artists.org/t/borders-and-decorative-brushes/192497",
-      "preview_url": "https://krita-artists.org/uploads/default/original/3X/5/1/5172c0b439c2b298651ad0d13ab992707c48eaf4.png"
-    },
-    {
       "id": "ka-196606",
       "name": "Toumin's Bobby Mechanical Pencil",
       "author": "Toumin",
       "category": "Lápis",
       "format": "Tópico",
-      "license": "Krita-Artists · 20 curtidas",
+      "license": "Krita-Artists · 21 curtidas",
       "description": "Hi! I made another brush! It took me a while to figure out how the tilt and blending mode work…but the result is good so I want to share it :3 If this look interesting to you please give…",
       "tags": [],
       "download_url": "",
@@ -2221,6 +2207,19 @@
       "download_url": "",
       "page_url": "https://krita-artists.org/t/skrimp-brushes/195035",
       "preview_url": "https://krita-artists.org/uploads/default/original/3X/3/8/38356be4d2813bfb131160bd79eea9c908eb4c16.png"
+    },
+    {
+      "id": "ka-196747",
+      "name": "Revived CMYK Brush Pack",
+      "author": "Revival",
+      "category": "Pintura",
+      "format": "Tópico",
+      "license": "Krita-Artists · 17 curtidas",
+      "description": "Hello guys, I have finally completed the creation of the Revived CMYK Brush Pack: a vintage colouring brush set for Krita. It is now available to download for free on Gumroad. The pack…",
+      "tags": [],
+      "download_url": "",
+      "page_url": "https://krita-artists.org/t/revived-cmyk-brush-pack/196747",
+      "preview_url": "https://krita-artists.org/uploads/default/original/4X/4/4/1/441aca12a42b11c1e1d573897cc44f3dc0ced035.jpeg"
     },
     {
       "id": "ka-190080",
